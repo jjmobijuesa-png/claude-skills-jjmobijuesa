@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "IBPP - EcuaLedger Soberana" (PC). Su carpeta de trabajo en `E:` ya no existe; se recomienda continuar en "IBPP - EcuaLedger Soberana v2" |
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
-| Último checkpoint | 2026-11-27 — ORQ-001 activado por el titular (orquestador: «IBPP - EcuaLedger Soberana v1»); ALB-AN-001, análisis de presupuestos, entregado; manifiesto con 99 fuentes (EXT01) |
+| Último checkpoint | 2026-11-28 — ALB-AN-002 (cadena de suministro, chips por sitio, sesgos, fracasos de zonas francas) y ALB-GO-001 (manual de gobernanza con IA local en tres niveles) entregados en G: y E: |
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -242,3 +242,5 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 27-nov: ALB-AN-001, análisis de presupuestos (7 págs., reservado), en Entregables 18-nov-2026, G: y E:. Clasifica 32 presupuestos: 10 verificados, 8 verificables y 14 creencias. Las creencias más pesadas son sobre Word Rich: identidad, USD 50 M y terreno. Porter: la SAS es el negocio más expuesto. Su anexo trae los requisitos de la ley con dueño, para revisar el resultado del orquestador.
 - **Para el que siga:** llevar al titular las seis decisiones de la sección 9 de ALB-AN-001. Sin su orden no se envía nada.
 - 27-nov (tarde): el titular decidió la opción B (título propio con reformatorias al COMF, Libro II). El orquestador toma los 10 requisitos de ALB-AN-001 como lista de aceptación. Los redactores esperan el reinicio del límite de 5 h.
+- 28-nov: ALB-AN-002 (10 págs., para desarrolladores y consultores) concluye que el cuello de botella son las celdas de media tensión (52 a 80 semanas) y los transformadores (30 a 65), no NVIDIA; la subestación de los meses 3 a 6 exige una fase 0 de compras. Chips: 38 servidores, 49 CPU, 8 GPU y 7.360 GB de DDR5 en los dos sitios; validadores activos en el Ecuador y en espera en Alfa Lab Dubái. Incluye sesgos y fracasos de zonas francas.
+- 28-nov: ALB-GO-001 (10 págs.), manual de gobernanza en tres niveles. Fija la autonomía de la IA de A0 a A4, tres índices separados y el autoaprendizaje en cinco tiempos con compuerta (sin reentrenamiento en línea), y un modo sin IA. Hoja de ruta de F0 a F4: la IA arranca ya con una estación local.
