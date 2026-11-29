@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "IBPP - EcuaLedger Soberana" (PC). Su carpeta de trabajo en `E:` ya no existe; se recomienda continuar en "IBPP - EcuaLedger Soberana v2" |
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
-| Último checkpoint | 2026-11-28 — ALB-AN-002 (cadena de suministro, chips por sitio, sesgos, fracasos de zonas francas) y ALB-GO-001 (manual de gobernanza con IA local en tres niveles) entregados en G: y E: |
+| Último checkpoint | 2026-11-28 (noche) — entregables reorganizados en `Expediente ZF` por temas; D-001 (espejo, 3 de 4) y D-002 (abogado) registradas; GO-001 v2 con anexos A a E |
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -244,3 +244,4 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 27-nov (tarde): el titular decidió la opción B (título propio con reformatorias al COMF, Libro II). El orquestador toma los 10 requisitos de ALB-AN-001 como lista de aceptación. Los redactores esperan el reinicio del límite de 5 h.
 - 28-nov: ALB-AN-002 (10 págs., para desarrolladores y consultores) concluye que el cuello de botella son las celdas de media tensión (52 a 80 semanas) y los transformadores (30 a 65), no NVIDIA; la subestación de los meses 3 a 6 exige una fase 0 de compras. Chips: 38 servidores, 49 CPU, 8 GPU y 7.360 GB de DDR5 en los dos sitios; validadores activos en el Ecuador y en espera en Alfa Lab Dubái. Incluye sesgos y fracasos de zonas francas.
 - 28-nov: ALB-GO-001 (10 págs.), manual de gobernanza en tres niveles. Fija la autonomía de la IA de A0 a A4, tres índices separados y el autoaprendizaje en cinco tiempos con compuerta (sin reentrenamiento en línea), y un modo sin IA. Hoja de ruta de F0 a F4: la IA arranca ya con una estación local.
+- 28-nov (noche): `Entregables 18-nov-2026` pasa a `Expediente ZF`, con diez temas y, en cada uno, `Word y DWG`, `PDF`, `DWG` y `Video`. Se actualizaron la herramienta de entrega, el manifiesto (sus rutas existen en disco), el LEAME y la memoria. El orquestador de ORQ-001 fue avisado y entrega en `02 Normativa`.
