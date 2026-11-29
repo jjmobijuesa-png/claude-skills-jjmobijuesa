@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-11-29 (mañana) — ALB-ZF-028 (FODA y DOFA, validación de lo planteado) entregado en `01 Estudio`; videos de ZF-027 en reintento por cupo diario de NotebookLM |
+| Último checkpoint | 2026-11-29 (tarde) — decisiones sobre ALB-ZF-028 ejecutadas: ZF-014 v8, ZF-015 v7, ZF-010 v5, ZF-018 v2, ZF-019 v2 y ZF-028 v2 con metas públicas |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -495,3 +495,4 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 28-nov (noche): ALB-GO-001 v2 (24 págs.) y ALB-AN-002 v2 entregados en `Expediente ZF\08 Centro de Datos e IA` (G: y E:); las v1 están en `_Versiones anteriores`. El manual suma los anexos A (16 procedimientos), B (banco de 200 preguntas), C (carta de gobierno), D (decisiones D-001 y D-002) y E (encargo al abogado).
 - 29-nov (madrugada): ALB-ZF-027 v1 entregado (recinto de 3.000 divisible, 300 habitaciones en el bloque, servicios de ciudad inteligente como credenciales verificables, tres escenarios de calendario). Videos ES y EN en generación en el cuaderno f214f670.
 - 29-nov (mañana): ALB-ZF-028 v1 entregado: 17 debilidades y amenazas, 6 atendidas, 8 parciales, 3 pendientes; tres compuertas nuevas para los documentos de obra. Videos de ZF-027 v2 en reintento horario (cupo diario).
+- 29-nov (tarde): tres compuertas adoptadas (ZF-014 v8, ZF-015 v7); ZF-010 v5 con una sola ley; ZF-018 v2 y ZF-019 v2 al día; metas públicas en ZF-028 v2 (8.1); sin segunda fuente de capital por decisión del titular. Videos de ZF-027 en reintento horario.
