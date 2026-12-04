@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-04 — ALB-AN-003 v2 (plan eléctrico, propuesta técnica para la operadora: energía propia como servicio, proveedores y hoja de ruta) entregado en 08 |
+| Último checkpoint | 2026-12-04 — ALB-ZF-022 v3 (reglamento interno con metas públicas, art. 66.1, y energía propia, art. 18) entregado en 02 Normativa |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -499,3 +499,4 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 29-nov (noche): ALB-AN-003 y ALB-AN-002 v3 por el comentario del especialista eléctrico; borrador de respuesta listo para el titular.
 - 29-nov (21:12): videos de ALB-ZF-027 entregados en G: y E: (ES v2 y EN v4), revisados en transcripción e imágenes.
 - 4-dic-2026: ALB-AN-003 v2 entregado (plan eléctrico por etapas, marco ARCONEL verificado, proveedores, hoja de ruta).
+- 4-dic-2026: ALB-ZF-022 v3 entregado. Aviso para el orquestador de ORQ-001: la versión vigente del reglamento interno es la v3 (arts. 18, 21, 30, 66.1, 67, 73 y 77.1); cualquier versión nueva debe partir de ella.
