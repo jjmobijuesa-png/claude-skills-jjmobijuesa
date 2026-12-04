@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-11-29 (noche) — videos de ALB-ZF-027 entregados (ES v2 y EN v4) en 01 Estudio, Video; ALB-AN-003 y ALB-AN-002 v3 entregados |
+| Último checkpoint | 2026-12-04 — ALB-AN-003 v2 (plan eléctrico, propuesta técnica para la operadora: energía propia como servicio, proveedores y hoja de ruta) entregado en 08 |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -498,3 +498,4 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 29-nov (tarde): tres compuertas adoptadas (ZF-014 v8, ZF-015 v7); ZF-010 v5 con una sola ley; ZF-018 v2 y ZF-019 v2 al día; metas públicas en ZF-028 v2 (8.1); sin segunda fuente de capital por decisión del titular. Videos de ZF-027 en reintento horario.
 - 29-nov (noche): ALB-AN-003 y ALB-AN-002 v3 por el comentario del especialista eléctrico; borrador de respuesta listo para el titular.
 - 29-nov (21:12): videos de ALB-ZF-027 entregados en G: y E: (ES v2 y EN v4), revisados en transcripción e imágenes.
+- 4-dic-2026: ALB-AN-003 v2 entregado (plan eléctrico por etapas, marco ARCONEL verificado, proveedores, hoja de ruta).
