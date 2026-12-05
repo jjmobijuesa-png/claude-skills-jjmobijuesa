@@ -29,6 +29,11 @@ _(Rutas dentro de `archivos/`. Marcar el archivo principal.)_
 ## Siguiente paso concreto
 PC: primer volcado en caliente (tema, razonamiento en curso, punteros a archivos, siguiente paso). Al volver, leer `archivos/marco-ingenieria-de-prompts.md` §2 («Qué debe volcar la PC») y descartar o confirmar el alcance propuesto.
 
+### Para la PC al tomar la posta (5-dic-2026, escrito por el coordinador)
+1. **Devolver el texto literal del prompt** que el coordinador le pidió hoy dos veces (destilación de dieciocho publicaciones de X.com). Su hilo registra que lo redactó y lo envió, pero **no llegó**: hay que reenviarlo como texto en el mensaje, no como ruta ni como resumen. Ya no se usará para ejecutar —la destilación está hecha— sino **para auditar qué exigía el prompt que el coordinador se saltó**.
+2. **Desbloquear el pendiente del 1-dic:** el video <https://youtu.be/qEFBBTZ0e5A>. Es la razón principal de este relevo: desde la nube no se pudo abrir y desde la PC sí.
+3. **Hacer el primer volcado en caliente**, que sigue pendiente desde el 29-sep. Mientras no exista, el tema del hilo no está confirmado y el espejo trabaja a ciegas.
+
 ## Pendientes / preguntas abiertas
 - **BLOQUEANTE (2026-12-01):** revisar el video https://youtu.be/qEFBBTZ0e5A (pedido de Francisco al espejo). Desde la nube no se pudo leer: se agregaron `www.youtube.com` y `youtu.be` al entorno con aprobación de Francisco, pero el lector web sigue sin resolver el dominio y la descarga de subtítulos por terminal fue denegada por permisos. Opciones: PC lo revisa (tiene YouTube), o Francisco pega la transcripción/título aquí.
 - Confirmar tema y archivo principal (PC).
