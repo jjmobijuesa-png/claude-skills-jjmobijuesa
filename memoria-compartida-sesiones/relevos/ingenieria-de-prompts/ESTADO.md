@@ -41,6 +41,6 @@ Primer volcado hecho el 5-dic-2026; checkpoint de esa fecha.
 3. **Hacer el primer volcado en caliente**, que sigue pendiente desde el 29-sep. Mientras no exista, el tema del hilo no está confirmado y el espejo trabaja a ciegas.
 
 ## Pendientes / preguntas abiertas
-- **BLOQUEANTE (2026-12-01):** revisar el video https://youtu.be/qEFBBTZ0e5A (pedido de Francisco al espejo). Desde la nube no se pudo leer: se agregaron `www.youtube.com` y `youtu.be` al entorno con aprobación de Francisco, pero el lector web sigue sin resolver el dominio y la descarga de subtítulos por terminal fue denegada por permisos. Opciones: PC lo revisa (tiene YouTube), o Francisco pega la transcripción/título aquí.
+- **RESUELTO (2026-12-05, PC):** vídeo https://youtu.be/qEFBBTZ0e5A transcrito con `youtube-corpus-jjmobijuesa` y revisado. Veredicto: divulgación/promo de «IA gratis e ilimitada» (7 herramientas), con patrocinador (Hostinger) y enlaces de afiliado, y nombres de modelo y benchmarks sin verificar. NO amerita skill (no pasa el operador de restar). Único mecanismo con transferencia posible: «reusar el harness de una app de escritorio y cambiarle el modelo para esquivar límites» (`ollama launch chatgpt`), pero es específico de ChatGPT/OpenAI y la casa corre en Claude: queda como contexto, no como skill. Transcripción en `E:\vars\var 5\YouTube-jjmobijuesa\transcripciones\_manuales\qEFBBTZ0e5A__qEFBBTZ0e5A.md`.
 - Confirmar tema y archivo principal (PC).
 - Preguntas para Francisco: ver `archivos/marco-ingenieria-de-prompts.md` §3.
