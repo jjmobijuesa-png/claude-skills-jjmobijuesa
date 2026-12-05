@@ -31,7 +31,7 @@ _(Rutas dentro de `archivos/`. Marcar el archivo principal.)_
 - `archivos/marco-ingenieria-de-prompts.md` — marco provisional del espejo (no es el archivo principal; el principal lo define la PC).
 
 ## Siguiente paso concreto
-1. Revisar el vídeo `qEFBBTZ0e5A` (transcripción en curso en la PC con `youtube-corpus-jjmobijuesa`) y destilar si transfiere.
+1. Vídeo `qEFBBTZ0e5A` revisado el 5-dic (ver Pendientes → RESUELTO): divulgación/promo, sin skill. A la espera de si Francisco quiere extraer algo puntual (p. ej. probar `ollama launch` o el «My Tools» de Flow).
 2. Preguntar a Francisco si, además del oficio aplicado, quiere una **skill-índice** que una las cuatro de prompting (opción A).
 Primer volcado hecho el 5-dic-2026; checkpoint de esa fecha.
 
