@@ -31,7 +31,9 @@ _(Rutas dentro de `archivos/`. Marcar el archivo principal.)_
 - `archivos/marco-ingenieria-de-prompts.md` — marco provisional del espejo (no es el archivo principal; el principal lo define la PC).
 
 ## Siguiente paso concreto
-PC: primer volcado en caliente (tema, razonamiento en curso, punteros a archivos, siguiente paso). Al volver, leer `archivos/marco-ingenieria-de-prompts.md` §2 («Qué debe volcar la PC») y descartar o confirmar el alcance propuesto.
+1. Revisar el vídeo `qEFBBTZ0e5A` (transcripción en curso en la PC con `youtube-corpus-jjmobijuesa`) y destilar si transfiere.
+2. Preguntar a Francisco si, además del oficio aplicado, quiere una **skill-índice** que una las cuatro de prompting (opción A).
+Primer volcado hecho el 5-dic-2026; checkpoint de esa fecha.
 
 ### Para la PC al tomar la posta (5-dic-2026, escrito por el coordinador)
 1. **Devolver el texto literal del prompt** que el coordinador le pidió hoy dos veces (destilación de dieciocho publicaciones de X.com). Su hilo registra que lo redactó y lo envió, pero **no llegó**: hay que reenviarlo como texto en el mensaje, no como ruta ni como resumen. Ya no se usará para ejecutar —la destilación está hecha— sino **para auditar qué exigía el prompt que el coordinador se saltó**.
