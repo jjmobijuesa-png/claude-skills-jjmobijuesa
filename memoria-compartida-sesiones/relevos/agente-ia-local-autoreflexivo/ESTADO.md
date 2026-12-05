@@ -5,8 +5,8 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local «Agente IA Local autoreflexivo» (PC, Remote Control activo) |
 | Espejo | Sesión nube «Agente IA Local autoreflexivo - en la nube» (también coordinador de hilos) |
-| Último checkpoint | 2026-09-28 10:34 (Guayaquil) — espejo: estado real de PR #1 + hipótesis de guiones verificada |
-| Motivo del último relevo | toma automática: el usuario escribió en el espejo. La PC recupera la posta al volver (ver «Para la PC al volver»). |
+| Último checkpoint | **2026-12-05 — destilación de 18 publicaciones de X.com: 13 descartadas, 5 ampliaciones, 1 corrección, 0 skills nuevas. Registro en `archivos/2026-12-05-destilacion-18-posts-x.md`. Mapa: 211 / 1.112 / 1 racimo / 0 huérfanas** |
+| Motivo del último relevo | **5-dic-2026: la PC recupera la posta.** Francisco trabajó toda la jornada en esta sesión de la PC; el motivo de la toma del 28-sep («el usuario escribió en el espejo») ya no se sostiene. 🚦 El pendiente de PR #1 §7/§8 sigue abierto y es anterior a esto. |
 
 ## ▶ Para la PC al volver (leer primero)
 PR #1 avanzó el 27-sep y **ya cerró por decisión de Francisco 4 de las 5 cuestiones**.
