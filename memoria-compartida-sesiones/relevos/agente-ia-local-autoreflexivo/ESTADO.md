@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| **TURNO** | NUBE |
+| **TURNO** | **PC** |
 | Principal | Sesión local «Agente IA Local autoreflexivo» (PC, Remote Control activo) |
 | Espejo | Sesión nube «Agente IA Local autoreflexivo - en la nube» (también coordinador de hilos) |
 | Último checkpoint | 2026-09-28 10:34 (Guayaquil) — espejo: estado real de PR #1 + hipótesis de guiones verificada |
