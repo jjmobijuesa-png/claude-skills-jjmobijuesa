@@ -17,7 +17,7 @@ DSCR, cierres mensuales ni modelos financieros con datos reales. Rige
 `gobernanza-datos-financieros-ia`. Para pasar un documento: **ruta local + resumen de lo concluido**.
 
 ## Tema / objetivo del hilo
-_Pendiente del primer volcado de la PC._ Skills del repo posiblemente relacionadas (sin confirmar): `prompting-opus-5-doctrina`, `selector-modelo-claude-optimo`, `eficiencia-generacion-respuestas`, `llave-maestra-autoaprendizaje-ia`.
+**Confirmado por la PC (5-dic-2026): INGENIERÍA DE PROMPTS APLICADA.** El hilo no desarrolla una doctrina nueva: es AUTOR y controlador de prompts robustos para los agentes de la casa, con la doctrina que ya existe — el **contrato de seis campos** de `politica-de-delegacion-a-subagentes`, la doctrina del **QUITAR** de `prompting-opus-5-doctrina`, el modelo por `selector-modelo-claude-optimo` y el archivo del aprendizaje por `llave-maestra-autoaprendizaje-ia`. De las opciones A-E del marco provisional, la real es el **oficio aplicado** (cercano a B): se redactan prompts concretos a pedido y se destilan skills cuando una fuente lo amerita. 🚦 **No se ejecutan los encargos que se inyectan** (eso es de la sesión destino). Parte del trabajo es para material **reservado** (`00 RESERVADO FD`) que **no sale de la PC**: no se resume aquí.
 
 ## Razonamiento en curso
 Espejo (sin volcado de la PC): el tema NO está confirmado. Se armó un marco provisional a partir de las 4 skills candidatas: cómo se relacionan, qué alcance podría tener el hilo, qué necesita volcar la PC y qué debe decidir Francisco. No se avanzó contenido de fondo para no inventar el tema.
