@@ -20,7 +20,11 @@ DSCR, cierres mensuales ni modelos financieros con datos reales. Rige
 **Confirmado por la PC (5-dic-2026): INGENIERÍA DE PROMPTS APLICADA.** El hilo no desarrolla una doctrina nueva: es AUTOR y controlador de prompts robustos para los agentes de la casa, con la doctrina que ya existe — el **contrato de seis campos** de `politica-de-delegacion-a-subagentes`, la doctrina del **QUITAR** de `prompting-opus-5-doctrina`, el modelo por `selector-modelo-claude-optimo` y el archivo del aprendizaje por `llave-maestra-autoaprendizaje-ia`. De las opciones A-E del marco provisional, la real es el **oficio aplicado** (cercano a B): se redactan prompts concretos a pedido y se destilan skills cuando una fuente lo amerita. 🚦 **No se ejecutan los encargos que se inyectan** (eso es de la sesión destino). Parte del trabajo es para material **reservado** (`00 RESERVADO FD`) que **no sale de la PC**: no se resume aquí.
 
 ## Razonamiento en curso
-Espejo (sin volcado de la PC): el tema NO está confirmado. Se armó un marco provisional a partir de las 4 skills candidatas: cómo se relacionan, qué alcance podría tener el hilo, qué necesita volcar la PC y qué debe decidir Francisco. No se avanzó contenido de fondo para no inventar el tema.
+Tema ya confirmado (arriba). Trabajo real del hilo, en punteros y **sin contenido reservado**:
+- Se destiló y enlazó en la red la skill `notebooklm-generador-de-bucles` (NotebookLM como generador de bucles; meta · iteración · SALIDA falsable; patrón de auditoría de documentos). Indexada; mapa regenerado.
+- Patrón de autoría fijado y repetido: contrato de seis campos, vetos de la casa, «no abrir subagentes salvo que FD lo pida», devolver el texto al solicitante y no ejecutar.
+- La doctrina del QUITAR y el selector de modelo se **aplican**, no se reescriben.
+El marco provisional del espejo (opciones A-E) queda acotado: la realidad es el oficio aplicado, no una doctrina nueva. Si FD quiere además una skill-índice que una las cuatro de prompting (opción A), es decisión suya.
 
 ## Archivos centrales
 _(Rutas dentro de `archivos/`. Marcar el archivo principal.)_
