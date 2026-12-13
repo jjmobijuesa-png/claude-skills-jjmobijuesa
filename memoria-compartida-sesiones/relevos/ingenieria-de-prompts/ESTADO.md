@@ -25,6 +25,7 @@ Tema ya confirmado (arriba). Trabajo real del hilo, en punteros y **sin contenid
 - Patrón de autoría fijado y repetido: contrato de seis campos, vetos de la casa, «no abrir subagentes salvo que FD lo pida», devolver el texto al solicitante y no ejecutar.
 - La doctrina del QUITAR y el selector de modelo se **aplican**, no se reescriben.
 - 12-dic-2026: patrón nuevo para encargos encadenados: un protocolo común que se lee una vez (grafo de dependencias, códice de claves, formato fijo de parte, compuertas) y prompts por objetivo que viajan **por ruta**, no pegados. El «lenguaje máquina» entre agentes se resuelve comprimiendo redundancia (punteros, claves, esquemas), no con notación inventada.
+- 13-dic-2026: el grafo es plástico. Un objetivo nuevo se agrega como nodo con sus aristas, al final de la tupla de estado, para no renumerar la bitácora. Las tareas nuevas se agregan a los prompts que aún no se inyectan, sin tocar los entregables hechos. Cuando hay una decisión de Francisco pendiente, los agentes escriben de modo que quepan las dos lecturas.
 El marco provisional del espejo (opciones A-E) queda acotado: la realidad es el oficio aplicado, no una doctrina nueva. Si FD quiere además una skill-índice que una las cuatro de prompting (opción A), es decisión suya.
 
 ## Archivos centrales
