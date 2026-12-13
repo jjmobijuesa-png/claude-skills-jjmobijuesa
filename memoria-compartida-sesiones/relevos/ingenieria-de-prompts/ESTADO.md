@@ -24,6 +24,7 @@ Tema ya confirmado (arriba). Trabajo real del hilo, en punteros y **sin contenid
 - Se destiló y enlazó en la red la skill `notebooklm-generador-de-bucles` (NotebookLM como generador de bucles; meta · iteración · SALIDA falsable; patrón de auditoría de documentos). Indexada; mapa regenerado.
 - Patrón de autoría fijado y repetido: contrato de seis campos, vetos de la casa, «no abrir subagentes salvo que FD lo pida», devolver el texto al solicitante y no ejecutar.
 - La doctrina del QUITAR y el selector de modelo se **aplican**, no se reescriben.
+- 12-dic-2026: patrón nuevo para encargos encadenados: un protocolo común que se lee una vez (grafo de dependencias, códice de claves, formato fijo de parte, compuertas) y prompts por objetivo que viajan **por ruta**, no pegados. El «lenguaje máquina» entre agentes se resuelve comprimiendo redundancia (punteros, claves, esquemas), no con notación inventada.
 El marco provisional del espejo (opciones A-E) queda acotado: la realidad es el oficio aplicado, no una doctrina nueva. Si FD quiere además una skill-índice que una las cuatro de prompting (opción A), es decisión suya.
 
 ## Archivos centrales
