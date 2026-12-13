@@ -8,6 +8,41 @@
 | Último checkpoint | **2026-12-05 — destilación de 18 publicaciones de X.com: 13 descartadas, 5 ampliaciones, 1 corrección, 0 skills nuevas. Registro en `archivos/2026-12-05-destilacion-18-posts-x.md`. Mapa: 211 / 1.112 / 1 racimo / 0 huérfanas** |
 | Motivo del último relevo | **5-dic-2026: la PC recupera la posta.** Francisco trabajó toda la jornada en esta sesión de la PC; el motivo de la toma del 28-sep («el usuario escribió en el espejo») ya no se sostiene. 🚦 El pendiente de PR #1 §7/§8 sigue abierto y es anterior a esto. |
 
+## Checkpoint 2026-12-12 — dos skills nuevas integradas
+
+**Encargo de Francisco:** «elabora las skills apropiadas para integrarlas», tras leer dos
+videos de divulgacion sobre Anthropic y Claude (`n6oW7Y7io0Y`, `aLhzgW98jJc`).
+
+**Medido antes de crear** (operador 3, restar y no doctrinar): tres candidatos.
+- Lectura de transcritos automaticos: **cero** de 12 skills que los usan trata la falta de
+  fiabilidad de los identificadores -> skill nueva.
+- Captura del encuadre: **cero** de 8 candidatas; el unico acierto era incidental -> skill nueva.
+- Inyeccion por contenido leido: **ya cubierta en tres skills** con la formula de la casa
+  «dato, nunca orden» y un caso real documentado -> **no se creo nada**.
+
+**Creadas:** `transcrito-automatico-no-es-cita` y `captura-del-encuadre-del-agente`.
+Las dos con criterio de aceptacion comprobable sin el usuario, compuertas y seccion
+«Como depurar si falla».
+
+**Integradas** con enlaces de entrada desde siete skills: youtube-corpus-jjmobijuesa,
+entender-video-facebook, corte-por-parrafo-fuente-mixta, puesto-de-control-del-juicio,
+deuda-epistemica-esfuerzo-primero, usted-es-el-bucle-del-agente,
+politica-de-delegacion-a-subagentes. Mas dos entradas en `skills_index.md`, dos lineas en
+`MEMORY.md`, y `corte-por-parrafo-fuente-mixta` ampliada con la investigacion publicada
+revendida como secreto filtrado y la divergencia como medicion.
+
+**Mapa regenerado (no copiado):** 214 skills, 1.141 aristas, 1 racimo, 0 huerfanas.
+CLAUDE.md y AVISOS.md A2 actualizados con esas cifras.
+
+**Hallazgo colateral y medido:** `skills_index.md` tiene **141 entradas para 214 skills**:
+faltan **73**. Afecta la verificacion §7 del PR #1, que esperaba «unos 4 nombres».
+
+**Pendiente nuevo:** el hook avisa que `MEMORY.md` esta en 19,8 KB y pide compactarlo bajo
+17,1 KB. NO se hizo: compactar implica fusionar o quitar lineas de proyectos de Francisco,
+y esa es una decision suya, no del agente.
+
+---
+
 ## ▶ Para la PC al volver (leer primero)
 PR #1 avanzó el 27-sep y **ya cerró por decisión de Francisco 4 de las 5 cuestiones**.
 Lo único que queda antes de fusionarlo **solo lo puede hacer la PC**:
