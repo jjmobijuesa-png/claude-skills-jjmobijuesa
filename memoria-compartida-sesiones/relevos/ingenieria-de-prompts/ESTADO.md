@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-05 — **turno pasado a la PC por orden expresa de Francisco.** La PC está viva: aceptó dos mensajes del coordinador hoy y arrancó turno en ambos |
+| Último checkpoint | 2026-12-12 — PC: encargo encadenado ORQ-004 (cinco objetivos con un protocolo común de agente a agente) redactado y aprobado por Francisco; objetivo 1 inyectado en una sesión de la casa y en curso. Contenido reservado: solo en la PC |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
