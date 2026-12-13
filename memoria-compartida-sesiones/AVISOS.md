@@ -14,7 +14,13 @@ un aviso se mueve a «Archivados» cuando ya no hace falta.
 - **A2 (2026-09-28) Red de skills.** `mapear_red_skills.py` ya conserva `_` en los nombres y
   `memoria-compartida-sesiones` está enlazada. Al citar
   notas de memoria, usar la grafía con guion bajo.
-  **Medido el 5-dic-2026 regenerando el mapa: 211 skills, 1.112 aristas, 1 racimo, 0 huérfanas.** (El 27-nov eran 210 / 1.079; la skill nueva es `conciliacion-multicuenta-fdc`, de otro hilo, no de este.) Las cifras de la tarde del 27-nov (199 / 897) eran previas a las tres skills de la clase 32.
+  **Medido el 12-dic-2026 regenerando el mapa: 214 skills, 1.141 aristas, 1 racimo, 0 huérfanas.**
+  (El 5-dic eran 211 / 1.112. De las tres nuevas, dos son de este hilo —`transcrito-automatico-no-es-cita`
+  y `captura-del-encuadre-del-agente`—; la tercera es de otro hilo y **no se identificó**: queda dicho,
+  no adivinado.)
+  🚦 **El catálogo `skills_index.md` tiene 141 entradas para 214 skills: le faltan 73.** No usar el
+  catálogo para saber si una skill existe; `barrer.py` busca en el cuerpo por eso mismo. Esto afecta
+  la verificación §7 del PR #1, que esperaba «unos 4 nombres». (El 27-nov eran 210 / 1.079; la skill nueva es `conciliacion-multicuenta-fdc`, de otro hilo, no de este.) Las cifras de la tarde del 27-nov (199 / 897) eran previas a las tres skills de la clase 32.
   Mapa regenerado ese día; el pendiente de regenerarlo queda CERRADO. Las cifras
   se generan con `mapear_red_skills.py`, no se copian a mano.
 - **A3 (2026-09-28) Rutina de cada respuesta**, para cada agente en su propio hilo:
