@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-21 — PC: ORQ-004 en curso. Cerró el objetivo 5 en la sesión Matriz y P verificó sus entregables; quedan decisiones de Francisco. Matriz sigue con la actualización de las piezas para terceros. Siguiente: procesar ese parte y armar la versión 4 del registro. |
+| Último checkpoint | 2026-12-21 — PC: ORQ-004 sin nodos en curso. Cerraron el objetivo 5 y la actualización de las piezas para terceros; P verificó todo y armó la versión 4 del registro de pendientes. Esperan decisiones de Francisco; dos encargos siguen en espera. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
