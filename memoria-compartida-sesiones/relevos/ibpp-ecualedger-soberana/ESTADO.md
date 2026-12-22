@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-21 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada y publicación 17 lista en E: |
+| Último checkpoint | 2026-12-21 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E: y borrador del reglamento de la reforma (ALB-ML-011 v0) entregado |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -503,8 +503,10 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 
 ## Checkpoint 2026-12-21 (PC)
 
-- **Ley v4 (ORQ-004.L4):** ALB-ML-001 a 004 v4 y ALB-ML-008 v2 en `06 Marco Legal Nacional` (G: y E:). Falta el parte a Ingeniería de prompts.
+- **Ley v4 (ORQ-004.L4):** ALB-ML-001 a 004 v4 y ALB-ML-008 v2 en `06 Marco Legal Nacional` (G: y E:). Parte enviado a Ingeniería de prompts.
 - **ALB-ML-009 v1:** criterio jurídico sobre la reforma al COMF (informe del 18-dic; falta cotejar con el texto autorizado).
 - **ALB-ML-010 v1:** régimen mixto con monedas estables. Puerta vigente: COMF, art. 99; autorización temporal en la codificación JPRM-2025-006-M, arts. 215 a 226. Propone arts. 94.1 a 94.5 y aclarar 96.4 y 164.3.
 - **Publicación 17:** dos presentaciones y dos textos en `Publicaciones LinkedIn FBSE\17_Reforma Monetaria Stablecoins`. Publica solo Francisco.
 - **Decide Francisco:** versión 5 de la ley, quién solicita la autorización temporal y primer caso de uso.
+- **ALB-ML-011 v0 (ORQ-004.L5):** borrador preliminar del reglamento de la reforma, 45 artículos, 7 páginas; en la carpeta 17 y en `06 Marco Legal Nacional`. Su memoria de sustento (011-A) es reservada y está solo en 06.
+- **En curso:** cargar el borrador al cuaderno de la reforma cuando Matriz libere el perfil del navegador; después, su segunda ronda de revisión.
