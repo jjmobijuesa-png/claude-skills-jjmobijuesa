@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-22 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento en versión 1 (ALB-ML-011 v1, tras la revisión de Matriz; la v0 está en el cuaderno), y borrador de la ley v5 listo, en espera de la decisión del Ejecutivo |
+| Último checkpoint | 2026-12-22 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento en versión 1 (ALB-ML-011 v1) y borrador de la ley v5 con regla de conflicto de intereses, entregados y cargados al cuaderno a87d9e35, en espera de la decisión del Ejecutivo |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -511,7 +511,8 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - **ALB-ML-011 v0 (ORQ-004.L5):** borrador preliminar del reglamento de la reforma, 45 artículos, 7 páginas; en la carpeta 17 y en `06 Marco Legal Nacional`. Su memoria de sustento (011-A) es reservada y está solo en 06.
 - **En espera:** decisión del Ejecutivo (para emitir la v5). Revisión diaria programada a las 08:33: tarea `vigilancia-decision-ejecutivo-reforma-comf`, bitácora `orq001\vigilancia_ejecutivo.md`.
 - **22-dic · ALB-ML-011 v1 y 011-A v1:** entregadas en 06 (G: y E:) y la 011 en la carpeta 17; v0 a `_Versiones anteriores`. Siete ajustes de Matriz y base nueva: COMF arts. 7, 22 y 26.1, COA arts. 86 y 87.
-- **22-dic · Conflicto de intereses en la v5:** FD lo aprobó. Aplicado al borrador en los arts. 11.1 (nuevo), 57 y 58, con reforma o sin ella; base CRE 232 y modelo COMF 7. Borrador de la v5 (72 páginas) y ALB-ML-012 v1 entregados en G: y E:; el borrador del 21-dic queda en `orq001\_copia_v5\borrador_21dic`. Informe de Gemini del hilo df5e6228717501cb guardado en `orq001\inv_22dic\dr3_final.txt` (59 mil caracteres, enlaces en `dr3_enlaces.txt`), sin cotejar; el hilo 8eb54acc674228ac sigue en la nube y Matriz avisa. **Retomar aquí:** cotejar y luego subirlos al cuaderno a87d9e35 como «Informe Gemini, sin verificar».
+- **22-dic · Cuaderno a87d9e35:** cargados por orden de FD ALB-ML-011 v1 (fuente f1ffba53, 45 artículos) y ALB-ML-001 v5 borrador (fuente dc97151d, 215 artículos). La v0 del reglamento se conserva: al consultar, pedir la v1.
+- **22-dic · Conflicto de intereses en la v5:** FD lo aprobó. Aplicado al borrador en los arts. 11.1 (nuevo), 57 y 58, con reforma o sin ella; base CRE 232 y modelo COMF 7. Borrador de la v5 (72 páginas) y ALB-ML-012 v1 entregados en G: y E:; el borrador del 21-dic queda en `orq001\_copia_v5\borrador_21dic`. Informe de Gemini del hilo df5e6228717501cb guardado en `orq001\inv_22dic\dr3_final.txt` (59 mil caracteres, enlaces en `dr3_enlaces.txt`), y el del hilo 8eb54acc674228ac en `dr4_final.txt` (62 mil), ambos sin cotejar. **Retomar aquí:** cotejar y luego subirlos al cuaderno a87d9e35 como «Informe Gemini, sin verificar».
 - **ALB-ML-011 v0 cargado al cuaderno** (fuente 952e402e). **Borrador de la ley v5 (ALB-ML-001) y tabla de cambios ALB-ML-012 v0** entregados en
   `06 Marco Legal Nacional`. No se emite hasta que se publique la decisión del Ejecutivo; rige la v4. Texto alterno sin la Reforma: PC,
   `orq001\_copia_v5\ley_sin_reforma.md`. Al cerrar: `orq001\v5\aplicar_v5.py` (con `--sin-reforma` si hay veto total).
