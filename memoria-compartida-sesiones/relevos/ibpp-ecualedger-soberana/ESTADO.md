@@ -509,9 +509,9 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - **Publicación 17:** dos presentaciones y dos textos en `Publicaciones LinkedIn FBSE\17_Reforma Monetaria Stablecoins`. Publica solo Francisco.
 - **Decide Francisco:** quién solicita la autorización temporal y primer caso de uso.
 - **ALB-ML-011 v0 (ORQ-004.L5):** borrador preliminar del reglamento de la reforma, 45 artículos, 7 páginas; en la carpeta 17 y en `06 Marco Legal Nacional`. Su memoria de sustento (011-A) es reservada y está solo en 06.
-- **En espera:** decisión del Ejecutivo (para emitir la v5) y decisión de FD sobre la regla de conflicto de intereses en la v5.
+- **En espera:** decisión del Ejecutivo (para emitir la v5). Revisión diaria programada a las 08:33: tarea `vigilancia-decision-ejecutivo-reforma-comf`, bitácora `orq001\vigilancia_ejecutivo.md`.
 - **22-dic · ALB-ML-011 v1 y 011-A v1:** entregadas en 06 (G: y E:) y la 011 en la carpeta 17; v0 a `_Versiones anteriores`. Siete ajustes de Matriz y base nueva: COMF arts. 7, 22 y 26.1, COA arts. 86 y 87.
-- **22-dic · Propuesta para la v5, sin aplicar:** `orq001\v5\propuesta_conflicto_intereses.md` (arts. 11.1, 57 y 58), sobre el modelo del art. 7 del COMF.
+- **22-dic · Conflicto de intereses en la v5:** FD lo aprobó. Aplicado al borrador en los arts. 11.1 (nuevo), 57 y 58, con reforma o sin ella; base CRE 232 y modelo COMF 7. Conversión y entrega del borrador y de ALB-ML-012 v1 en curso.
 - **ALB-ML-011 v0 cargado al cuaderno** (fuente 952e402e). **Borrador de la ley v5 (ALB-ML-001) y tabla de cambios ALB-ML-012 v0** entregados en
   `06 Marco Legal Nacional`. No se emite hasta que se publique la decisión del Ejecutivo; rige la v4. Texto alterno sin la Reforma: PC,
   `orq001\_copia_v5\ley_sin_reforma.md`. Al cerrar: `orq001\v5\aplicar_v5.py` (con `--sin-reforma` si hay veto total).
