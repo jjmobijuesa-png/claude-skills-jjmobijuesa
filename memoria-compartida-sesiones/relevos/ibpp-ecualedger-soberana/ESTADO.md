@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-21 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento (ALB-ML-011 v0) entregado y cargado al cuaderno, y borrador de la ley v5 listo, en espera de la decisión del Ejecutivo |
+| Último checkpoint | 2026-12-22 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento en versión 1 (ALB-ML-011 v1, tras la revisión de Matriz; la v0 está en el cuaderno), y borrador de la ley v5 listo, en espera de la decisión del Ejecutivo |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -509,7 +509,9 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - **Publicación 17:** dos presentaciones y dos textos en `Publicaciones LinkedIn FBSE\17_Reforma Monetaria Stablecoins`. Publica solo Francisco.
 - **Decide Francisco:** quién solicita la autorización temporal y primer caso de uso.
 - **ALB-ML-011 v0 (ORQ-004.L5):** borrador preliminar del reglamento de la reforma, 45 artículos, 7 páginas; en la carpeta 17 y en `06 Marco Legal Nacional`. Su memoria de sustento (011-A) es reservada y está solo en 06.
-- **En espera:** decisión del Ejecutivo (para emitir la v5) y revisión de Matriz a ALB-ML-011 (para abrir su v1).
+- **En espera:** decisión del Ejecutivo (para emitir la v5) y decisión de FD sobre la regla de conflicto de intereses en la v5.
+- **22-dic · ALB-ML-011 v1 y 011-A v1:** entregadas en 06 (G: y E:) y la 011 en la carpeta 17; v0 a `_Versiones anteriores`. Siete ajustes de Matriz y base nueva: COMF arts. 7, 22 y 26.1, COA arts. 86 y 87.
+- **22-dic · Propuesta para la v5, sin aplicar:** `orq001\v5\propuesta_conflicto_intereses.md` (arts. 11.1, 57 y 58), sobre el modelo del art. 7 del COMF.
 - **ALB-ML-011 v0 cargado al cuaderno** (fuente 952e402e). **Borrador de la ley v5 (ALB-ML-001) y tabla de cambios ALB-ML-012 v0** entregados en
   `06 Marco Legal Nacional`. No se emite hasta que se publique la decisión del Ejecutivo; rige la v4. Texto alterno sin la Reforma: PC,
   `orq001\_copia_v5\ley_sin_reforma.md`. Al cerrar: `orq001\v5\aplicar_v5.py` (con `--sin-reforma` si hay veto total).
