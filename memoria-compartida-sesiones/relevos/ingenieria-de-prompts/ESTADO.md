@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-21 — PC: ORQ-004 sin nodos en curso. Matriz entregó los términos de las acciones preferidas; P los verificó y armó la versión 6 del registro de pendientes. Quedan dos decisiones de Francisco y consultas para el abogado. Dos encargos siguen en espera. |
+| Último checkpoint | 2026-12-21 — PC: ORQ-004 sin nodos en curso. Matriz entregó los términos de las acciones preferidas; P los verificó y armó la versión 6 del registro de pendientes. Quedan dos decisiones de Francisco y consultas para el abogado. Dos encargos siguen en espera. Después: impresión de una carta resuelta (la impresora pedía JPEG baseline) y skills actualizadas: regla cero v1.4, impresión v2.3, una skill nueva de acciones preferidas y la nota de anatocismo; mapa de la red regenerado. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
