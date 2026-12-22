@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-04 — ALB-ZF-022 v3 (reglamento interno con metas públicas, art. 66.1, y energía propia, art. 18) entregado en 02 Normativa |
+| Último checkpoint | 2026-12-21 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada y publicación 17 lista en E: |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
@@ -500,3 +500,11 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - 29-nov (21:12): videos de ALB-ZF-027 entregados en G: y E: (ES v2 y EN v4), revisados en transcripción e imágenes.
 - 4-dic-2026: ALB-AN-003 v2 entregado (plan eléctrico por etapas, marco ARCONEL verificado, proveedores, hoja de ruta).
 - 4-dic-2026: ALB-ZF-022 v3 entregado. Aviso para el orquestador de ORQ-001: la versión vigente del reglamento interno es la v3 (arts. 18, 21, 30, 66.1, 67, 73 y 77.1); cualquier versión nueva debe partir de ella.
+
+## Checkpoint 2026-12-21 (PC)
+
+- **Ley v4 (ORQ-004.L4):** ALB-ML-001 a 004 v4 y ALB-ML-008 v2 en `06 Marco Legal Nacional` (G: y E:). Falta el parte a Ingeniería de prompts.
+- **ALB-ML-009 v1:** criterio jurídico sobre la reforma al COMF (informe del 18-dic; falta cotejar con el texto autorizado).
+- **ALB-ML-010 v1:** régimen mixto con monedas estables. Puerta vigente: COMF, art. 99; autorización temporal en la codificación JPRM-2025-006-M, arts. 215 a 226. Propone arts. 94.1 a 94.5 y aclarar 96.4 y 164.3.
+- **Publicación 17:** dos presentaciones y dos textos en `Publicaciones LinkedIn FBSE\17_Reforma Monetaria Stablecoins`. Publica solo Francisco.
+- **Decide Francisco:** versión 5 de la ley, quién solicita la autorización temporal y primer caso de uso.
