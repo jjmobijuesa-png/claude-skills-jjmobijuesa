@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-21, noche — PC: Francisco aprobó las dos decisiones de las acciones preferidas (relatadas por Matriz). Matriz inyectó en la sesión IBPP un nodo nuevo, el borrador del reglamento de la reforma monetaria; P lo agregó al grafo y a la bitácora y avisó los roces con otros nodos. El nodo de la ley v4 quedó verificado en disco; falta su parte. |
+| Último checkpoint | 2026-12-21, noche — PC: Matriz investiga, por encargo de Francisco, el conflicto de intereses en la ley penal para una lectura crítica de los cinco objetivos. P le pasó los puntos de contacto con entidades públicas que la matriz de conflictos no cubría y no duplica la investigación. La ley v4 quedó cerrada con su parte; el borrador del reglamento está entregado y se verifica después. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
