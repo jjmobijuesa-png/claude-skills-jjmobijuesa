@@ -12,7 +12,7 @@
 
 | Espejo | Sesión nube "Espejo — IBPP - EcuaLedger Soberana" |
 
-| Último checkpoint | 2026-12-22 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento en versión 2 (ALB-ML-011 v2, sustento leído en webs oficiales; cargada al cuaderno a87d9e35) y borrador de la ley v5 con regla de conflicto de intereses, en espera de la decisión del Ejecutivo |
+| Último checkpoint | 2026-12-22 — Reforma al COMF aprobada por la Asamblea: ALB-ML-009 v1 (criterio) y ALB-ML-010 v1 (régimen mixto con monedas estables), ley v4 entregada, publicación 17 lista en E:, borrador del reglamento en versión 2 (ALB-ML-011 v2, sustento leído en webs oficiales; cargada al cuaderno a87d9e35) y borrador de la ley v5 con regla de conflicto de intereses, en espera de la decisión del Ejecutivo; piezas «5» de la publicación 17 (artículo y presentación del reglamento) listas en E:, las publica FD; aprobado «públicas o particulares» en el art. 7 del Reglamento General, para el cierre de la v5 |
 
 | Motivo del último relevo | La PC retoma: encargo del titular (análisis de presupuestos, 26-nov) |
 
