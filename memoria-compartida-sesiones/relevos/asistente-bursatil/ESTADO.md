@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-22 22:55 — PC: Banco Guayaquil a fondo con criterios de Burry entregado; grupo fijo de 10 empresas ecuatorianas en la revisión semanal |
+| Último checkpoint | 2026-12-22 23:07 — PC: Cervecería Nacional a fondo entregado; BBPC (dueña de las marcas) sumada al grupo; cuaderno de Buffett como segundo filtro |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -36,12 +36,18 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Boletín de Mercapital: acciones y precios desactualizados en Banco Guayaquil; recalcular siempre múltiplos y dividendos.
 - Grupo Ecuador (en `ecuador.py`): Banco Guayaquil, Pichincha, Produbanco, Bolivariano, Favorita, Cervecería Nacional, Holcim, Inversancarlos, San Carlos, Bolsa de Quito.
 
+- **Criterios complementarios (orden de Francisco, 22-dic):** cuaderno NotebookLM 9e54d4fa-933f-4395-9d64-dfe88b88bc55 (Buffett). **Burry es prioritario**; Buffett es segundo filtro. Chocan en rentabilidad sobre patrimonio.
+- Cervecería Nacional: reparte 100 % de la utilidad; marcas en BBPC desde 2019 (ingresos de BBPC = 28 % de las ventas); operación 2025 +3,7 % frente a utilidad +15 %; dividendos sumados +2 % en ocho años; 2026 con volumen récord, ayudado por ICE cero del 12-jun al 19-jul.
+- Falta de Cervecería: estados auditados 2025 completos (flujo de caja, deuda, partes relacionadas) y contrato de regalía.
+- API BVG: `issuers/E.A1` (CNC), `/dividends`, `issuers/material-events/search?dateFrom&dateTo&originatorCode` (rango máximo corto: consultar por trimestres). `financial-info/audited` son balances de la propia bolsa, no de emisores.
+- Santa Fe Valores prohíbe la extracción automatizada: consultar solo a mano, no meterla en los scripts.
+
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, segunda empresa del grupo ecuatoriano y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, tercera empresa del grupo ecuatoriano (sugerida: Corporación Favorita) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
