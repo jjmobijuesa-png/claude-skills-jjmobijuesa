@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-23 — PC: Matriz entregó el análisis de los informes nuevos sobre monedas estables y una guía de estudio. P los verificó; quedan cuatro decisiones de Francisco y varios datos por comprobar, anotados para la próxima versión del registro. |
+| Último checkpoint | 2026-12-23 — PC: emitida la versión 10 del registro único de pendientes, con la regla de los nodos, las decisiones de Francisco sobre monedas estables y los partes de Matriz y de la sesión IBPP. Verificada y copiada a las dos unidades. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
