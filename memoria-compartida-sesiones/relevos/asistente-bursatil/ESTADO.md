@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-22 23:07 — PC: Cervecería Nacional a fondo entregado; BBPC (dueña de las marcas) sumada al grupo; cuaderno de Buffett como segundo filtro |
+| Último checkpoint | 2026-12-22 23:26 — PC: Corporación Favorita a fondo; hallazgo: Panamá, US$ 618 M invertidos y 1,2 M de utilidad en 2024 |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -42,12 +42,15 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - API BVG: `issuers/E.A1` (CNC), `/dividends`, `issuers/material-events/search?dateFrom&dateTo&originatorCode` (rango máximo corto: consultar por trimestres). `financial-info/audited` son balances de la propia bolsa, no de emisores.
 - Santa Fe Valores prohíbe la extracción automatizada: consultar solo a mano, no meterla en los scripts.
 
+- Corporación Favorita (E.B9): 0,92 veces patrimonio del grupo, deuda neta 329 M (2024), valor de empresa 5,5 veces EBITDA; Panamá ganó 1,2 M sobre 618 M; margen neto 7,4 → 6,1 % desde 2014; Daroco compró 693.722 acciones en diciembre de 2026. Fuente clave: informe financiero 2024 en corporativo.mercapital.ec (84 páginas, consolidado en pp. 76-81).
+- Falta de Favorita: consolidado y flujo de caja 2025, utilidad neta 2025 de Grupo Rey.
+
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, tercera empresa del grupo ecuatoriano (sugerida: Corporación Favorita) y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, cuarta empresa del grupo ecuatoriano (sugerida: Inversancarlos) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
