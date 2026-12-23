@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-22 23:26 — PC: Corporación Favorita a fondo; hallazgo: Panamá, US$ 618 M invertidos y 1,2 M de utilidad en 2024 |
+| Último checkpoint | 2026-12-23 13:54 — PC: Inversancarlos a fondo; hallazgo: solo 4,43 % del ingenio; depende de Papelera y de Colombia |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -45,12 +45,15 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Corporación Favorita (E.B9): 0,92 veces patrimonio del grupo, deuda neta 329 M (2024), valor de empresa 5,5 veces EBITDA; Panamá ganó 1,2 M sobre 618 M; margen neto 7,4 → 6,1 % desde 2014; Daroco compró 693.722 acciones en diciembre de 2026. Fuente clave: informe financiero 2024 en corporativo.mercapital.ec (84 páginas, consolidado en pp. 76-81).
 - Falta de Favorita: consolidado y flujo de caja 2025, utilidad neta 2025 de Grupo Rey.
 
+- Inversancarlos (E.20, ISC): US$ 2,29; 0,79 veces patrimonio; utilidad real 2025 16,6 M (la publicada, 14,9, descuenta 10 % de reserva legal). Papelera Nacional 40,4 → 4,8 M (2022-2025); Cartonera Colombia (94,15 %) 12,5 M. Solo 4,43 % de San Carlos. Aranceles de Colombia feb-jun 2026 y zafra suspendida, sin reflejar en balances. Fuentes: informe 2023 en inversancarlos.com.ec, vitela.ai (superintendencias), boletín de los lunes de Mercapital.
+- Falta de Inversancarlos: informes 2024 y 2025, deuda y flujo consolidados, vigencia del Decreto 455 de Colombia.
+
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, cuarta empresa del grupo ecuatoriano (sugerida: Inversancarlos) y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, quinta empresa del grupo ecuatoriano (sugerida: Holcim Ecuador) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
