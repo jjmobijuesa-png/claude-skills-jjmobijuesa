@@ -25,6 +25,7 @@ Un hilo = un agente de la PC = una carpeta en `relevos/` = un chat espejo en la 
 | `ingenieria-de-prompts` | Ingienería de prompts | "Espejo — Ingienería de prompts" | PC | Primer volcado en caliente desde la PC |
 | `junta-politica-financiera-blockchain-soberana` | JRPFM (PC) | "JRPFM" (nube; antes "Ecuador financial policy blockchain integration") | PC | Matriz artículo por artículo con el informe de primer debate; falta acceso a la carpeta de Drive |
 | `ibpp-ecualedger-soberana` | IBPP - EcuaLedger Soberana (id PC pendiente) | "Espejo — IBPP - EcuaLedger Soberana" | PC | Primer volcado en caliente desde la PC; hilo hermano de `junta-politica-financiera-blockchain-soberana` |
+| `asistente-bursatil` | Asistente bursátil | (pendiente del coordinador) | PC | Análisis de Nvidia a fondo; ver su ESTADO |
 
 Avisos vigentes para todos los agentes: `AVISOS.md` (el hook los muestra en cada respuesta).
 Registro de espejos con ids de sesión: `ESPEJOS.md`. Espejos nuevos: skill `espejo-automatico-remote-control`.
