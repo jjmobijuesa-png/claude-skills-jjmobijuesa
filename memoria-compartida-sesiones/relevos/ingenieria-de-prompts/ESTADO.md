@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-22 — PC: por orden de Francisco, P emitió la versión 7 del registro único de pendientes, con todo lo que estaba en cola: las lecturas de Matriz, la ley de la sesión IBPP y las decisiones nuevas que esperan a Francisco. La unidad de Drive se había desmontado y P la volvió a abrir antes de copiar. |
+| Último checkpoint | 2026-12-22 — PC: P emitió la versión 7 del registro único. Después, Francisco aprobó las cuatro decisiones de monedas estables; P las anotó en la bitácora, las dejó en cola para la próxima versión y avisó a Matriz. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
