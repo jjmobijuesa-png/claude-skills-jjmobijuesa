@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-22 — PC: la sesión IBPP no estaba cerrada, sino dormida (la app había soltado su proceso). P la despertó enviándole el mensaje por su identificador, le entregó los avisos pendientes y anotó el remedio en la memoria. |
+| Último checkpoint | 2026-12-23 — PC: Francisco fijó la regla de los nodos (el ecosistema no los opera; puede suministrarlos e instalarlos si los entrega). P verificó las versiones nuevas de la sesión IBPP y anotó los ajustes para la próxima versión del registro. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
