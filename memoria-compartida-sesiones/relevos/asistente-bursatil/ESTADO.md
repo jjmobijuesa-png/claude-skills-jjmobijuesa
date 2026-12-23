@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-22 22:42 — PC: tres revisiones semanales activas (viernes 04:00, 11:00 y 17:00), con bolsas del mundo y del Ecuador |
+| Último checkpoint | 2026-12-22 22:55 — PC: Banco Guayaquil a fondo con criterios de Burry entregado; grupo fijo de 10 empresas ecuatorianas en la revisión semanal |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -29,12 +29,19 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Ecuador: la API pública de la Bolsa de Guayaquil da precios (57 valores) e índices. El sitio de la Bolsa de Quito rechaza la lectura automática (406): no forzar; el Ecuindex sale del boletín de los lunes de Mercapital (uso interno, no reproducir).
 - Ojo: los precios de Guayaquil no traen fecha de última operación y difieren del boletín (Cervecería 52 y 56; Holcim 45 y 50). El rendimiento por dividendo del boletín no cuadra con efectivo/precio en varios emisores.
 
+- **Orden de Francisco (22-dic): mantener los criterios de Burry como eje, datos al máximo de actualidad, sin inventar, y Perplexity para hallar enlaces confiables.** Todo dato de Perplexity se abre en su origen: el 22-dic atribuyó al banco la solvencia de 13,40 %, que es el promedio de la banca (la del banco es 14,44 %, sep-26).
+- Criterios de Burry, fuente primaria: https://substack.com/@michaeljburry/note/c-191040794
+- Banco Guayaquil: mora igual (2,43 %) pero castigos ene-nov +56 %; utilidad jul-nov −6,1 %; 2,1 veces libros; matriz con préstamo de 83 M para el aumento de capital. Provisiones cubren lo impago, refinanciado y reestructurado.
+- JPRFM-2026-051-F: lo diferido por El Niño (hasta 90 días) no cuenta como vencido: la mora bancaria informará menos.
+- Boletín de Mercapital: acciones y precios desactualizados en Banco Guayaquil; recalcular siempre múltiplos y dividendos.
+- Grupo Ecuador (en `ecuador.py`): Banco Guayaquil, Pichincha, Produbanco, Bolivariano, Favorita, Cervecería Nacional, Holcim, Inversancarlos, San Carlos, Bolsa de Quito.
+
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\NVDA_2026-12-22.pdf` (principal), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, análisis crítico de una empresa ecuatoriana y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, segunda empresa del grupo ecuatoriano y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
