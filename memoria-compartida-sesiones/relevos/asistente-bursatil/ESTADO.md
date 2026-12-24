@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 20:31 — PC: Produbanco a fondo; provisiones cubren 79 % del impago más lo rehecho (Guayaquil 101 %); disco E: de vuelta |
+| Último checkpoint | 2026-12-23 20:41 — PC: Banco Pichincha a fondo; provisiones 176 % del impago más lo rehecho, pero castigos en alza, solvencia 16,46 → 13,47 % y Colombia en pérdida |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -56,12 +56,14 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Produbanco (B.23; PRD en Guayaquil, PRE en Quito): US$ 2,10; 1,58 veces patrimonio y 11,5 veces utilidad (Guayaquil 2,06 y 13,5). Utilidad ene-nov 100,6 M (+32 %). Impago más rehecho 5,6 % de cartera, cubierto 79 % (Guayaquil 101 %, sistema 113 %). Provisiones −3 % con cartera +9 %. Solvencia 12,48 % (primario 8,9 puntos). Los documentos del banco están ahora en cdn.grupopromerica.com; los enlaces /media/ dan 404.
 - `ecuador.py`: corregida la nota falsa de Holcim («dividendo suspendido y dueño»), origen del error dicho a Francisco.
 
+- Banco Pichincha (B.19; PCH en Guayaquil, PCD en Quito): US$ 190; 1,39 veces patrimonio y 12,2 veces utilidad. Utilidad ene-nov 222,6 M (+13 %). Impago más rehecho 6,4 %, cubierto 176 %. Castigos ene-nov entre 462 y 492 M (cálculo propio; 384 en todo 2025). Solvencia 13,47 % (nov, Capital.ec). Colombia perdió 104.752 M de pesos a septiembre. Sin verificar: que esa pérdida sea 13 % menor que un año antes.
+
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoPichincha_2026-12-23.pdf`, `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, séptima empresa del grupo ecuatoriano (sugerida: Banco Pichincha) y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, octava empresa del grupo ecuatoriano (sugerida: Banco Bolivariano) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
