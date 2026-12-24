@@ -524,4 +524,4 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
   `06 Marco Legal Nacional`. No se emite hasta que se publique la decisión del Ejecutivo; rige la v4. Texto alterno sin la Reforma: PC,
   `orq001\_copia_v5\ley_sin_reforma.md`. Al cerrar: `orq001\v5\aplicar_v5.py` (con `--sin-reforma` si hay veto total).
 
-- 23-dic-2026 (noche): nota técnica del Alpha Lab (hardware y software, 3 págs., inglés) y segundo correo al contacto europeo, listos y archivados en G: y E:. Sin enviar; espera aprobación de FD. Hallazgo: no hay código propio de contratos ni de red; FIPS 140-2 pasó a lista histórica (actualizar en el Reglamento v5 si FD aprueba).
+- 23-dic-2026 (noche): nota técnica del Alpha Lab (hardware y software, 3 págs., inglés) y segundo correo al contacto europeo, archivados en G: y E:; correo ENVIADO con aprobación de FD. Hallazgo: no hay código propio de contratos ni de red; FIPS 140-2 pasó a lista histórica (actualizar en el Reglamento v5 si FD aprueba).
