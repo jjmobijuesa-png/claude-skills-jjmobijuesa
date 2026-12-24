@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 20:24 — PC: Holcim Ecuador a fondo; reparte 99 % de lo que gana en dos dividendos al año; disco E: desconectado |
+| Último checkpoint | 2026-12-23 20:31 — PC: Produbanco a fondo; provisiones cubren 79 % del impago más lo rehecho (Guayaquil 101 %); disco E: de vuelta |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -51,14 +51,17 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Holcim Ecuador (E.42; HLC en Guayaquil, HLE en Quito): US$ 50 en Quito (17-dic), 45 en Guayaquil; 3,2 veces patrimonio; utilidad 2025 85,0 M (142,7 en 2014); margen bruto 47,7 → 39,8 % (2023-2025). Dividendo en marzo y otro mayor en diciembre: 760 M aprobados 2019-2026 frente a 766 M ganados 2018-2025. UNACEM +20,2 % en el 3T-2026 con mercado +8,1 % (Banco Central).
 - CORRECCIÓN: es falso que Holcim suspendiera el dividendo, y no hay respaldo de un cambio de dueño. No repetirlo.
 - Por confirmar: resolución del 14-dic-2026 en la API de la BVG, solo fracciones; por proporción, unos US$ 4,10 por acción y nominal de 3 a 5. Falta el acta. holcim.com.ec responde 403: no esquivarlo.
-- 🚦 23-dic: el disco USB con E: no lo detecta Windows. Allí están `ecuador.py`, los informes previos y lo que usan las tareas del viernes 25-dic. Informe de Holcim guardado en `C:\Users\datos\Downloads\Asistente-bursatil\` (copiar a E: cuando vuelva).
+- 🚦 23-dic: el disco USB (D: y E:) cayó a las 20:11 y volvió a las 20:26; archivos del hilo íntegros y Holcim copiado. Copia de Holcim y Produbanco también en Descargas.
+
+- Produbanco (B.23; PRD en Guayaquil, PRE en Quito): US$ 2,10; 1,58 veces patrimonio y 11,5 veces utilidad (Guayaquil 2,06 y 13,5). Utilidad ene-nov 100,6 M (+32 %). Impago más rehecho 5,6 % de cartera, cubierto 79 % (Guayaquil 101 %, sistema 113 %). Provisiones −3 % con cartera +9 %. Solvencia 12,48 % (primario 8,9 puntos). Los documentos del banco están ahora en cdn.grupopromerica.com; los enlaces /media/ dan 404.
+- `ecuador.py`: corregida la nota falsa de Holcim («dividendo suspendido y dueño»), origen del error dicho a Francisco.
 
 ## Archivos centrales
-Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
+Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, sexta empresa del grupo ecuatoriano (sugerida: Produbanco) y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, séptima empresa del grupo ecuatoriano (sugerida: Banco Pichincha) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
