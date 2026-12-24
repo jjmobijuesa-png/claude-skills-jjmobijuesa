@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 20:49 — PC: comparativo de ocho empresas e instrucciones de seguimiento escritas; tarea del viernes 18:00 pendiente de autorización de Francisco |
+| Último checkpoint | 2026-12-23 20:49 — PC: comparativo de ocho empresas e instrucciones de seguimiento escritas; tarea del viernes 18:00 creada |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -60,7 +60,7 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 
 - Comparativo Burry (8 empresas): más cerca Favorita e Inversancarlos; dependen de un dato Pichincha, Nvidia y Holcim; sin margen Guayaquil, Produbanco y Cervecería. Archivos: `Comparativo_Burry_2026-12-23.html` y PDF, `INSTRUCCIONES_SEGUIMIENTO.md`, `hechos.py` (comunicados), `a_pdf.py`, carpeta `lecturas`.
 - Pichincha, añadido: junta del 23-nov autorizó hasta 300 M en deuda convertible (primera emisión 80 M). Se había escapado porque la bolsa corta consultas simultáneas (curl 52); `hechos.py` ya reintenta. Repaso de 80 días de las once empresas: nada más sin recoger.
-- Tarea semanal del agente (viernes 18:00): NO creada; el permiso fue denegado y falta que Francisco la autorice.
+- Tarea semanal del agente: creada en la app, `asistente-bursatil-lectura-semanal`, viernes 18:00; primera corrida 25-dic. No guardó modo de permisos: puede detenerse a preguntar. Sin probar todavía.
 
 ## Archivos centrales
 Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoPichincha_2026-12-23.pdf`, `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
