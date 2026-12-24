@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 20:41 — PC: Banco Pichincha a fondo; provisiones 176 % del impago más lo rehecho, pero castigos en alza, solvencia 16,46 → 13,47 % y Colombia en pérdida |
+| Último checkpoint | 2026-12-23 20:49 — PC: comparativo de ocho empresas e instrucciones de seguimiento escritas; tarea del viernes 18:00 pendiente de autorización de Francisco |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -57,6 +57,10 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - `ecuador.py`: corregida la nota falsa de Holcim («dividendo suspendido y dueño»), origen del error dicho a Francisco.
 
 - Banco Pichincha (B.19; PCH en Guayaquil, PCD en Quito): US$ 190; 1,39 veces patrimonio y 12,2 veces utilidad. Utilidad ene-nov 222,6 M (+13 %). Impago más rehecho 6,4 %, cubierto 176 %. Castigos ene-nov entre 462 y 492 M (cálculo propio; 384 en todo 2025). Solvencia 13,47 % (nov, Capital.ec). Colombia perdió 104.752 M de pesos a septiembre. Sin verificar: que esa pérdida sea 13 % menor que un año antes.
+
+- Comparativo Burry (8 empresas): más cerca Favorita e Inversancarlos; dependen de un dato Pichincha, Nvidia y Holcim; sin margen Guayaquil, Produbanco y Cervecería. Archivos: `Comparativo_Burry_2026-12-23.html` y PDF, `INSTRUCCIONES_SEGUIMIENTO.md`, `hechos.py` (comunicados), `a_pdf.py`, carpeta `lecturas`.
+- Pichincha, añadido: junta del 23-nov autorizó hasta 300 M en deuda convertible (primera emisión 80 M). Se había escapado porque la bolsa corta consultas simultáneas (curl 52); `hechos.py` ya reintenta. Repaso de 80 días de las once empresas: nada más sin recoger.
+- Tarea semanal del agente (viernes 18:00): NO creada; el permiso fue denegado y falta que Francisco la autorice.
 
 ## Archivos centrales
 Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoPichincha_2026-12-23.pdf`, `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
