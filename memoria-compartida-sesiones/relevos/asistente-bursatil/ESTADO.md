@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 13:54 — PC: Inversancarlos a fondo; hallazgo: solo 4,43 % del ingenio; depende de Papelera y de Colombia |
+| Último checkpoint | 2026-12-23 20:24 — PC: Holcim Ecuador a fondo; reparte 99 % de lo que gana en dos dividendos al año; disco E: desconectado |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -48,12 +48,17 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Inversancarlos (E.20, ISC): US$ 2,29; 0,79 veces patrimonio; utilidad real 2025 16,6 M (la publicada, 14,9, descuenta 10 % de reserva legal). Papelera Nacional 40,4 → 4,8 M (2022-2025); Cartonera Colombia (94,15 %) 12,5 M. Solo 4,43 % de San Carlos. Aranceles de Colombia feb-jun 2026 y zafra suspendida, sin reflejar en balances. Fuentes: informe 2023 en inversancarlos.com.ec, vitela.ai (superintendencias), boletín de los lunes de Mercapital.
 - Falta de Inversancarlos: informes 2024 y 2025, deuda y flujo consolidados, vigencia del Decreto 455 de Colombia.
 
+- Holcim Ecuador (E.42; HLC en Guayaquil, HLE en Quito): US$ 50 en Quito (17-dic), 45 en Guayaquil; 3,2 veces patrimonio; utilidad 2025 85,0 M (142,7 en 2014); margen bruto 47,7 → 39,8 % (2023-2025). Dividendo en marzo y otro mayor en diciembre: 760 M aprobados 2019-2026 frente a 766 M ganados 2018-2025. UNACEM +20,2 % en el 3T-2026 con mercado +8,1 % (Banco Central).
+- CORRECCIÓN: es falso que Holcim suspendiera el dividendo, y no hay respaldo de un cambio de dueño. No repetirlo.
+- Por confirmar: resolución del 14-dic-2026 en la API de la BVG, solo fracciones; por proporción, unos US$ 4,10 por acción y nominal de 3 a 5. Falta el acta. holcim.com.ec responde 403: no esquivarlo.
+- 🚦 23-dic: el disco USB con E: no lo detecta Windows. Allí están `ecuador.py`, los informes previos y lo que usan las tareas del viernes 25-dic. Informe de Holcim guardado en `C:\Users\datos\Downloads\Asistente-bursatil\` (copiar a E: cuando vuelva).
+
 ## Archivos centrales
 Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
 `ecuador.py`, `revision_semanal.py` y `resumenes\` (misma carpeta). Tareas de Windows: «Asistente bursatil (viernes 0400 / 1100 / 1700)».
 
 ## Siguiente paso concreto
-Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, quinta empresa del grupo ecuatoriano (sugerida: Holcim Ecuador) y seguir el dinero de Nvidia.
+Revisar el primer resumen del viernes 25-dic-2026 (feriado: mostrará el último cierre). Después, sexta empresa del grupo ecuatoriano (sugerida: Produbanco) y seguir el dinero de Nvidia.
 
 ## Pendientes / preguntas abiertas
 - Leer el 10-Q de Nvidia completo de forma directa.
