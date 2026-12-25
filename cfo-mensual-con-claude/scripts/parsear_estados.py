@@ -88,7 +88,7 @@ last_conc=r-1
 if 'Resumen Bancario' in wb.sheetnames: del wb['Resumen Bancario']
 ws=wb.create_sheet('Resumen Bancario')
 NAVY='1F3864'; BLUE='2E5496'; HDRG='BDD7EE'; GREEN='E2EFDA'; RED='FCE4E4'; GOLD='FFF2CC'
-ws.merge_cells('A1:D1'); bset(ws.cell(1,1,'RESUMEN BANCARIO PRODUBANCO 2026 (cta. 02013011800)'),bold=True,size=12,color='FFFFFF',fill=NAVY,align='center')
+ws.merge_cells('A1:D1'); bset(ws.cell(1,1,'RESUMEN BANCARIO PRODUBANCO 2026 (cta. …1800)'),bold=True,size=12,color='FFFFFF',fill=NAVY,align='center')
 bset(ws.cell(2,1,'Reconciliado: suma de movimientos = Saldo Final - Inicial en los 6 estados.'),size=9,align='left'); ws.merge_cells('A2:D2')
 r=4
 for i,h in enumerate(['MES','EGRESOS (deb)','INGRESOS (cre)','NETO']): bset(ws.cell(r,i+1,h),bold=True,fill=HDRG,align='center')

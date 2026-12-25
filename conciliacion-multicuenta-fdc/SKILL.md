@@ -2,8 +2,8 @@
 name: conciliacion-multicuenta-fdc
 description: |
   Concilia la caja REAL de Francisco Duque cuando el dinero vive repartido en varias
-  cuentas: la corriente Produbanco 02013011800 (operativa) y la de ahorros Produbanco
-  20002966261 a nombre de Diana Villavicencio (RESERVA DE SEGURIDAD, dinero suyo).
+  cuentas: la corriente Produbanco …1800 (operativa) y la de ahorros Produbanco
+  …6261 a nombre de un tercero (RESERVA DE SEGURIDAD, dinero suyo).
   Regla madre: **las transferencias ENTRE cuentas propias son NEUTRAS** — no son ingreso
   ni gasto, solo cambian de bolsillo. Contarlas infla el gasto y esconde la caja.
   Produce la posicion de caja consolidada, corrige el flujo del mes y recalcula runway.
@@ -37,8 +37,8 @@ metadata:
 ## Las cuentas (mapa verificado)
 | # | Cuenta | Titular | Rol | Evidencia |
 |---|---|---|---|---|
-| 1 | **Produbanco corriente 02013011800** | Francisco Duque Cedeño (CI 1203120884) | **Operativa**: recibe el depósito de honorarios y paga el día a día | Estado julio 2026 |
-| 2 | **Produbanco ahorros 20002966261** | Diana Johanna Villavicencio Rivera (CI 1205144692) | **Reserva de seguridad** — dinero de Francisco. Se abastece la operativa desde aquí cuando hace falta | Estado agosto 2026 |
+| 1 | **Produbanco corriente …1800** | Francisco Duque | **Operativa**: recibe el depósito de honorarios y paga el día a día | Estado julio 2026 |
+| 2 | **Produbanco ahorros …6261** | Un tercero (ver `private/cuentas.md`) | **Reserva de seguridad** — dinero de Francisco. Se abastece la operativa desde aquí cuando hace falta | Estado agosto 2026 |
 | 3 | Banco del Pacífico cta. cte. | Francisco Duque | Residual (saldo informado 7,26) | Informado por el usuario |
 | 4 | B. Pacífico — ETRIEK ECUADOR S.A. | La compañía | **NO consolida**: es de la sociedad, no del patrimonio personal | Informado por el usuario |
 
@@ -55,8 +55,8 @@ Ambas dan una lectura falsa del flujo operativo y del runway.
 
 ## Como identificar un traslado
 - **En la operativa:** `TRANSFERENCIA INTERBANCARIA B.L.` o `TRANSFERENCIA CTAS TERCEROS`
-  cuyo destino sea la cuenta de reserva (contraparte **Diana Villavicencio** en la
-  notificación de Produbanco).
+  cuyo destino sea la cuenta de reserva (en la notificación de Produbanco,
+  la contraparte es el titular de la reserva: su nombre está en `private/cuentas.md`).
 - **En la reserva:** `TRANSFERENCIA INTERBANCARIA B.L.` de salida en fechas y montos que
   reaparecen como crédito en la operativa.
 - 🚦 Regla de emparejamiento: **mismo monto ± tarifa (0,41) y fecha ±2 días**.

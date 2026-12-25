@@ -264,7 +264,7 @@ nuevos fijos de agosto (Mutualista 340 + CPA 25 + Anthropic 20).
 ## 🔄 SEGUNDO CORTE — agosto 2026 CERRADO Y CONCILIADO (2026-09-05)
 
 Ya no es proyección: agosto se cerró contra **los estados de las dos cuentas**
-(operativa Produbanco 02013011800 + reserva 20002966261 a nombre de D. Villavicencio),
+(operativa Produbanco …1800 + reserva …6261 a nombre de un tercero),
 emparejando traslados por **número de referencia** ([[conciliacion-multicuenta-fdc]]).
 Ambas cuentas **cuadran al centavo**.
 

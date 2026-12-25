@@ -47,7 +47,7 @@ Lee `C:\Users\datos\.claude\projects\C--Users-datos-Downloads\memory\MEMORY.md` 
 `project_finanza_integral_perfil_millonario.md`. El espacio vivo es
 `E:\vars\var 11-11 Finanza Integral` (indice `INDICE_FINANZA_INTEGRAL.md`). El libro operativo es
 `03 Flujo de Caja\Flujo de Efectivo 2026.xlsx` (hojas: Indicadores, Flujo, Resumen Bancario,
-Conciliacion, Reglas). Cuenta principal analizada: Produbanco 02013011800 (correo **fedphd@gmail.com**,
+Conciliacion, Reglas). Cuenta principal analizada: Produbanco …1800 (correo **fedphd@gmail.com**,
 que el conector Gmail MCP NO ve → se usa el perfil Playwright dedicado `browser_profile_fedphd`).
 
 ## Doctrina central (la tesis del post de Pescador)
