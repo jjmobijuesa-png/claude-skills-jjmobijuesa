@@ -31,6 +31,24 @@ Skills que lo componen: `programa-estudio-profundo-mit` (v2.0, fábrica de progr
 `universidad-abierta-catalogo` (51 fuentes verificadas, 9 pilares) · `metodo-mit-notebooklm-riguroso`
 (método por unidad) · `intereses-educacion-aprendizaje` (insumo de ponderación, no fuente de estudio).
 
+## ⏸ Punto de parada (24-dic-2026, 21:05)
+**Francisco pidió parar. No se retoma sin su orden.** No queda nada corriendo ni a medio escribir.
+
+Terminado y comprobado: las 46 publicaciones destiladas y su registro; las clases 41, 42 y 43 (Aula, PDF y
+cuaderno); bitácoras; la regla «sin respuesta no es fallo»; el buscador (94 de 94); y la cosechadora de
+LinkedIn, que tardaba más que los 15 minutos de límite de su tarea y dejaba sin clasificar 25 de 41 corridas.
+Ahora baja solo hasta lo conocido: 71 segundos, código 0, prueba en `probar_cosecha.py`. Respaldo en
+`~/.claude/skills-backup/2026-12-24-destilacion-46/`.
+
+Falta, en este orden:
+1. `linkedin-guardados-fedphd/SKILL.md`: contar los dos modos (hasta el puente y `--completa`), el veredicto
+   `SIN_PUENTE`, la avería del límite de 15 minutos, y corregir «Recurrencia», que aún describe la semanal.
+2. `guardian_red.py`: decir en palabras el código 0x41306 (la cortaron antes de terminar) y sumar su caso a la
+   prueba. `guardian_red.json`: vigilar que `linkedin-autoreflex.log` no pase de 5 días.
+3. Decidir si el caso entra en la clase 42: es la primera avería que el guardián halló solo.
+4. Regenerar mapa y cifras; correr la batería y el guardián completo.
+5. Informe final a Francisco, con las tres clases y las decisiones que le tocan.
+
 ## Dónde está el Aula (medido el 24-dic-2026)
 **62 páginas HTML**, 54 tarjetas en el índice, un PDF por página más el del índice y **61 fuentes `ready`** en el cuaderno
 (id `97f4018b`). Las clases numeradas llegan a la **43**.
