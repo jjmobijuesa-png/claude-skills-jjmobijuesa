@@ -534,3 +534,12 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - **Al publicarse la decisión del Ejecutivo:** cotejar la v3 con el texto publicado. No se ha cargado a ningún cuaderno.
 - **24-dic · Para el cierre de la ley v5 (relatado por la sesión Matriz, sin cotejar aquí):** el titular cerró el informe penal de Gemini; no va al cuaderno a87d9e35 ni a la carpeta de normas. COIP 286 sigue vigente (Corte Constitucional, auto de inadmisión 157-25-IN, 19-dic-2025). Las dudas sobre el 287.1 (proponer normas, declaración de intereses, «representación institucional») esperan al abogado penalista. Al 24-dic no se halló sanción, objeción ni publicación de la reforma al COIP. Sin cambios en ALB-ML-011 v3.
 - **Para ALB-ML-011 v4 (cuando el Ejecutivo decida sobre la ley):** 1) art. 40, precisar quién ejecuta las verificaciones técnicas, el Banco Central o un tercero acreditado (observación de la sesión Matriz). 2) Al presentar el borrador, la declaración de intereses que el titular ya aprobó debe nombrar también el software de interoperabilidad de Etriek (art. 46; ver el punto 13 de la memoria 011-A v3).
+
+## 🚦 Retomar aquí: ALB-IN-001 v1 (encargo del titular, transmitido por la sesión de prompts, 24-dic noche)
+
+- **Qué es:** informe a todo color de los cambios en los nodos de la IBPP, para el equipo desarrollador del Paraguay. Pieza C: la envía solo el titular.
+- **Prompt completo:** `08 Zona Franca Riobamba (GAD)\Hilos WA y prompts\ORQ-004 Prompts\ORQ-004 Prompt IN-001 Informe de Nodos para el Equipo del Paraguay.md` (sha c3379dde0a85, comprobado en G:). Leerlo entero antes de redactar: filtro de pieza C, formato y rutas.
+- **Estado:** solo se ubicaron las fuentes. No se ha leído ni redactado nada.
+- **Lo que el equipo ya tiene** (`01 Centro de Datos y Equipo Desarrollador\PDF`): MdE-001 v3 y anexos A v2, C v2 y D v2; ALB-RQ-001; ALB-GR-001 y GR-002; ALB-EE-001 v2; ALB-PR-001; ALB-BL-001.
+- **Diseño nuevo:** ALB-GO-001 v5 y ALB-AN-002 v4 (`Expediente Principal ZF\08 Centro de Datos e IA`); ALB-SO-006 v5 y SO-010 v3 (`05 Sociedad`); ALB-MN-001-C v3 (`13 Modelo de Negocio\01 Modelo DP World`); textos y armadores en `C:\Users\datos\.notebooklm-extractos\nodos`.
+- **Pasos:** leer ambos grupos; tabla antes y después; cinco figuras (lado a lado, plano de la sala, topología, custodia y entrega, vínculo con el puerto); Word, PDF y correo .txt en G: y E:; parte a la sesión de prompts con sha, páginas, figuras y pendientes.
