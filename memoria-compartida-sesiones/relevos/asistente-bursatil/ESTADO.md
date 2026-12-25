@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Asistente bursátil" (PC) |
 | Espejo | Sesión nube "Espejo — Asistente bursátil" |
-| Último checkpoint | 2026-12-23 20:49 — PC: comparativo de ocho empresas e instrucciones de seguimiento escritas; tarea del viernes 18:00 creada |
+| Último checkpoint | 2026-12-25 (consulta de fondo del comparativo) |
 | Motivo del último relevo | — |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -61,6 +61,8 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Comparativo Burry (8 empresas): más cerca Favorita e Inversancarlos; dependen de un dato Pichincha, Nvidia y Holcim; sin margen Guayaquil, Produbanco y Cervecería. Archivos: `Comparativo_Burry_2026-12-23.html` y PDF, `INSTRUCCIONES_SEGUIMIENTO.md`, `hechos.py` (comunicados), `a_pdf.py`, carpeta `lecturas`.
 - Pichincha, añadido: junta del 23-nov autorizó hasta 300 M en deuda convertible (primera emisión 80 M). Se había escapado porque la bolsa corta consultas simultáneas (curl 52); `hechos.py` ya reintenta. Repaso de 80 días de las once empresas: nada más sin recoger.
 - Tarea semanal del agente: creada en la app, `asistente-bursatil-lectura-semanal`, viernes 18:00; primera corrida 25-dic. No guardó modo de permisos: puede detenerse a preguntar. Sin probar todavía.
+
+- **Consulta de fondo del comparativo (25-dic-2026), respondida en la conversación; informes sin tocar.** El orden no cambia. Dos correcciones pendientes de autorización en los informes: (a) cobertura de bancos: faltaba la cartera COVID-19 por vencer (cuentas 1491 y 1494): Pichincha 171 % (no 176), Produbanco 77 % (no 79; alerta en 75), sistema 111 % (no 113), Guayaquil 101 %; (b) descuento de Favorita: US$ 156 M sobre el patrimonio de los propietarios 2024, y solo US$ 38 M frente al de la matriz 2025. Nvidia: 10-Q leído en la SEC (se abre en el navegador integrado): debilidades materiales confirmadas; el dato que decide es la investigación del directorio.
 
 ## Archivos centrales
 Locales en la PC, `E:\vars\var 5\Asistente-bursatil\`: `PDF\BancoPichincha_2026-12-23.pdf`, `PDF\Produbanco_2026-12-23.pdf`, `PDF\HolcimEcuador_2026-12-23.pdf`, `PDF\Inversancarlos_2026-12-23.pdf`, `PDF\CorporacionFavorita_2026-12-22.pdf`, `PDF\CerveceriaNacional_2026-12-22.pdf`, `PDF\BancoGuayaquil_2026-12-22.pdf` y `PDF\NVDA_2026-12-22.pdf` (principales), `NVDA_2026-12-22.html`, `bolsas.py`, `datos\`.
