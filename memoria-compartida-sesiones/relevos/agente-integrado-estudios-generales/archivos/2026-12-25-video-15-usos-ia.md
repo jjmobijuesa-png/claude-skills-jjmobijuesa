@@ -25,13 +25,13 @@ y las tres preguntas del cierre.
 |---|---|---|---|---|---|
 | 1 | 00:43 | Quitar los anuncios de la tele con la ficha del modelo | Descartado | Anécdota sin fuente, y supone modificar un aparato. Lo aprovechable, dar el material real, ya estaba | `politica-de-delegacion-a-subagentes` |
 | 2 | 01:10 | Liberar un lector Kindle | Descartado | Igual razón | — |
-| 3 | 01:16 | Subir el Wi-Fi de 90 a 292 Mbps | **Amplía** | Medir **a través del aparato** antes de tocar el router. Aplicado en casa: el enlace pasa de 54 Mbps, y eso prueba que el WMM ya está encendido. Nada que corregir | nota de la red de casa |
+| 3 | 01:20 | Subir el Wi-Fi de 90 a 292 Mbps | **Amplía** | Medir **a través del aparato** antes de tocar el router. Aplicado en casa: el enlace pasa de 54 Mbps, y eso prueba que el WMM ya está encendido. Nada que corregir | nota de la red de casa |
 | 4 | 02:41 | Mac lento con un minero dentro | **Amplía** | Pedir las horas acumuladas y no la foto del momento; preguntar quién firma; pedir permiso antes de limpiar | `diagnostico-reparacion-windows-rendimiento` |
-| 5 | 04:50 | Pantalla de coche con programas ajenos | **Amplía** | El mismo apartado que el 4 | ídem |
+| 5 | 05:05 | Pantalla de coche con programas ajenos | **Amplía** | El mismo apartado que el 4 | ídem |
 | 6 | 05:46 | Una aspiradora abre 7.000 | **Amplía** | Haber entrado no es tener permiso. Prueba: con la credencial del aparato A, pedir los datos del B | `del-miedo-al-requisito-verificable` · propuesta para los surtidores de agua |
 | 7 | 06:30 | Revisar un alojamiento desde el portátil | Descartado | Es sondear una red ajena, y un «no hay nada» no certifica: el propio video lo dice | — |
 | 8 | 07:04 | Aplicación para el bebé, hecha por su padre | Ya cubierto | Confirmado en The Star; las «cuatro páginas», no | `pagina-web-cuatro-pasos-con-ia` · `auditoria-evidencia-cuatro-niveles` |
-| 9 | 07:45 | Traducir páginas a 48 idiomas | Descartado | No aplica a la casa | — |
+| 9 | 07:50 | Traducir páginas a 48 idiomas | Descartado | No aplica a la casa | — |
 | 10 | 08:16 | Mercadillo de agentes | **Amplía** | Quien pierde no se entera: toda delegación con dinero se compara con una referencia de fuera | `politica-de-delegacion-a-subagentes` |
 | 11 | 10:52 | Candidato a planeta y 74 pruebas para tumbarlo | Ya cubierto | Es la clase 43. Sin resultado publicado. ⏳ revisar 2027-03-24 | `rigor-matematico-filtro-pseudociencia` |
 | 12 | 11:49 | Empresa de fármacos de una sola persona | Descartado | No se verificó y no traslada | — |
