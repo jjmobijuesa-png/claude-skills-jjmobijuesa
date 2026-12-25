@@ -2,11 +2,11 @@
 
 | Campo | Valor |
 |---|---|
-| **TURNO** | NUBE |
+| **TURNO** | PC |
 | Principal | Sesión local "Agente integrado de estudios generales" (PC, Remote Control; id `session_01JSarGTUMKzdRtJ9A3tWnQx`) |
 | Espejo | Sesión nube "Espejo — Agente integrado de estudios generales" (`session_01AguoXGhX3USeg2VFUHUhvc`) |
-| Último checkpoint | 2026-09-28 (Guayaquil) — **PC: primer volcado hecho** en `archivos/volcado-pc-01.md`; tema confirmado y estado real de los artefactos |
-| Motivo del último relevo | La PC entregó el volcado; el trabajo que sigue es de redacción (paso 1–2 de la §9 del volcado) |
+| Último checkpoint | 2026-12-24 (Guayaquil), noche — **PC: destiladas 46 publicaciones** (registro en `archivos/2026-12-24-destilacion-46-publicaciones.md`), 0 skills nuevas, clases 41, 42 y 43 publicadas en el Aula y en el cuaderno |
+| Motivo del último relevo | Toma de posta por A3: Francisco siguió el hilo en la PC. El espejo no había escrito desde el 28-sep |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
 `archivos/` transporta **resúmenes y punteros en Markdown, nunca el documento fuente**
@@ -31,9 +31,22 @@ Skills que lo componen: `programa-estudio-profundo-mit` (v2.0, fábrica de progr
 `universidad-abierta-catalogo` (51 fuentes verificadas, 9 pilares) · `metodo-mit-notebooklm-riguroso`
 (método por unidad) · `intereses-educacion-aprendizaje` (insumo de ponderación, no fuente de estudio).
 
+## Dónde está el Aula (medido el 24-dic-2026)
+**62 páginas HTML**, 54 tarjetas en el índice, un PDF por página más el del índice y **61 fuentes `ready`** en el cuaderno
+(id `97f4018b`). Las clases numeradas llegan a la **43**.
+
+| Clase | De qué trata | Dónde |
+|---|---|---|
+| 41 · Comprobar es el trabajo | Las cuatro preguntas de «está comprobado» y el defecto plantado | `04-ia-y-sistemas/` |
+| 42 · El equipo que se revisa a sí mismo | Los cuatro sentidos del agente local y cómo falla cada uno en silencio | `04-ia-y-sistemas/` |
+| 43 · Buscar mil veces encuentra algo | Pruebas múltiples, con calculadora sin conexión | `05-matematica/` |
+
+Taller, con el generador y un comprobador que se examina a sí mismo:
+`E:\vars\var 5\Universidad-Abierta\clases-fuente\41-43-comprobar-vigilar-buscar\`.
+
 ## Razonamiento en curso
-El estado real es más avanzado que el marco suponía: **30 páginas HTML** en 8 carpetas temáticas,
-**30 PDF** y **31 fuentes `ready`** en el cuaderno de NotebookLM (id `97f4018b`), con grounding ya
+(Escrito el 28-sep; las cifras de este párrafo son de ese día.) El estado real es más avanzado que el
+marco suponía: 30 páginas HTML en 8 carpetas temáticas, 30 PDF y 31 fuentes `ready`, con grounding ya
 verificado. El **Paso 0 del método MIT está cumplido**: hay corpus ratificado.
 
 El hueco que manda el trabajo: de los 12 microciclos del programa, solo el **MC1** y el **MC2** tienen
@@ -48,7 +61,7 @@ tiene material**. Ese es el siguiente trabajo real del hilo.
 - `archivos/marco-estudios-generales.md` — marco provisional del espejo. Acertó el tema; queda como
   antecedente. Donde discrepe con el volcado, manda el volcado.
 - **Archivo principal en la PC (el que manda sobre el contenido):**
-  `G:\Mi unidad\Clases-Magistrales-HTML\00-programa-y-catalogo\15-programa-estudios-generales.html`.
+  `G:\Mi unidad\5 Clases-Magistrales-HTML\00-programa-y-catalogo\15-programa-estudios-generales.html`.
 
 ## Siguiente paso concreto
 **Espejo (paso 1–2 de la §9 del volcado), una vez Francisco dé el OK al MC3:**
@@ -66,6 +79,11 @@ preguntas del método MIT corridas sobre el corpus ampliado.
 `~`**; sin cifras de expedientes, ubicaciones, contactos ni cotizaciones exactas.
 
 ## Pendientes / preguntas abiertas
+- **Del 24-dic, decisiones de Francisco:** que el guardián de la casa corra solo al encender; activar la
+  recuperación de la tarea del Banco Central; guardar en git las skills pendientes; corregir tres citas
+  adaptadas de la lección L05; extender a las páginas anteriores el ajuste para teléfono.
+- **La clase 43 adelanta un tramo del MC3** (pruebas múltiples). Al redactar el sílabo, enlazarla en vez de
+  repetirla.
 - **Para Francisco (única compuerta abierta):** ¿el siguiente microciclo es el **MC3** (estadística,
   el que sigue por prerrequisito y el marcado como más importante) o prefiere saltar al **MC4**
   (valoración y costo de capital) o al **MC11** (economía política e instituciones)?
