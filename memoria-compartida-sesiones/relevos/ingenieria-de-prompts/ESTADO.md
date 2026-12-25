@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-23 noche — PC: el disco externo se desconectó tras la suspensión y volvió sano; P comparó las copias de hoy y coinciden. Anotados para la próxima versión del registro un dato nuevo sobre el salario de 2027 y una presentación que solo está en Drive. |
+| Último checkpoint | 2026-12-24 noche — PC: Francisco cerró la investigación penal en Gemini; la consulta al abogado penalista quedó entregada y verificada en las dos unidades. Anotado para la próxima versión del registro. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
