@@ -64,15 +64,16 @@ de Anthropic: van con sus límites escritos.
 | `quien_gasta_procesador.ps1` (nuevo, dentro de la skill de Windows) | Dice quién gasta, desde cuándo y quién lo firma. Solo lectura | 17 de 17 casos |
 | `extraer_transcripciones.py` (reescrito) | Un intento por vía, nunca escribe ante un bloqueo, declara la cobertura | 20 de 20; caza 5 de 5 defectos plantados; un video real, idéntico palabra por palabra |
 | `guardian_red.py` | **Las pruebas solo crecen:** avisa si a una batería le quitan o le cambian un caso, y corre todas las baterías | 26 de 26; caza 7 de 7 defectos plantados |
-| `barrer.py` y su batería | De 94 a 108 consultas | Primera medida, sin corregir: 9 de 14 |
+| `barrer.py` y su batería | De 94 a 109 consultas; hoy acierta las 109, 88 en primer puesto | Primera medida, sin corregir: 10 de 15 |
 | `linkedin-guardados-fedphd` | Cuenta los dos modos y la avería del límite de 15 minutos | Contrastado con el registro de la tarea |
 | Clase 42 del Aula | Caso nuevo: «La predicción se cumplió esa misma noche» | Comprobador en OK, PDF al día |
 
 Se revisó además el equipo de Francisco con el guion nuevo. **Lo hallado se le informa a él y queda en la
 memoria local; aquí no se escribe.**
 
-Once skills ampliadas o corregidas: las citadas arriba, `biohacking-agente-longevidad` (se contradecía
-sobre las cookies) y `regla-del-primer-tropiezo`.
+Doce skills ampliadas o corregidas: las citadas arriba, `biohacking-agente-longevidad` (se contradecía
+sobre las cookies), `regla-del-primer-tropiezo` y `skills-versionado-git-github`: en `main` no existe el
+guardado «solo local», porque el gancho del relevo sube la rama entera.
 
 ## Lo que esta tanda enseñó sobre quien triaja
 

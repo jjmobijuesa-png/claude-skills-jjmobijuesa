@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Agente integrado de estudios generales" (PC, Remote Control; id `session_01JSarGTUMKzdRtJ9A3tWnQx`) |
 | Espejo | Sesión nube "Espejo — Agente integrado de estudios generales" (`session_01AguoXGhX3USeg2VFUHUhvc`) |
-| Último checkpoint | 2026-12-25 13:40 (Guayaquil) — **PC: destilado el video «15 usos»** (registro en `archivos/2026-12-25-video-15-usos-ia.md`), 0 skills nuevas y once ampliadas o corregidas; cerrada también la tanda del 24-dic (`archivos/2026-12-24-destilacion-46-publicaciones.md`) |
+| Último checkpoint | 2026-12-25 13:40 (Guayaquil) — **PC: destilado el video «15 usos»** (registro en `archivos/2026-12-25-video-15-usos-ia.md`), 0 skills nuevas y doce ampliadas o corregidas; cerrada también la tanda del 24-dic (`archivos/2026-12-24-destilacion-46-publicaciones.md`) |
 | Motivo del último relevo | Toma de posta por A3: Francisco siguió el hilo en la PC. El espejo no había escrito desde el 28-sep |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -40,7 +40,7 @@ encargo del video «15 usos». **No queda nada corriendo ni a medio escribir.**
 | `linkedin-guardados-fedphd` | Los dos modos, `SIN_PUENTE`, la avería del límite de 15 minutos y «Recurrencia» corregida |
 | `guardian_red.py` | Dice en palabras el código 0x41306, vigila la fecha del registro de LinkedIn y avisa si a una batería le quitan o le cambian un caso. Autoprueba: 26 de 26 |
 | Clase 42 | Caso nuevo en la página y en el PDF. 🚦 El cuaderno conserva la versión del 24-dic |
-| Buscador | 108 de 108 consultas, 87 en primer puesto. Las 14 nuevas, antes de corregir: 9 de 14 |
+| Buscador | 109 de 109 consultas, 88 en primer puesto. Las 15 nuevas, antes de corregir: 10 de 15 |
 | Mapa | 216 skills, 1.176 aristas, un racimo, 0 huérfanas, 167 notas |
 | Guardián completo | Sin fallos y tres avisos |
 
@@ -96,7 +96,7 @@ preguntas del método MIT corridas sobre el corpus ampliado.
 
 ## Pendientes / preguntas abiertas
 - **Del 24-dic, decisiones de Francisco:** que el guardián de la casa corra solo al encender; activar la
-  recuperación de la tarea del Banco Central; guardar en git las skills pendientes; corregir tres citas
+  recuperación de la tarea del Banco Central; guardar en git las skills pendientes (🚦 al guardarlas en `main` suben solas a GitHub; leer antes las compuertas 7 y 8 de `skills-versionado-git-github`); corregir tres citas
   adaptadas de la lección L05; extender a las páginas anteriores el ajuste para teléfono.
 - **Del 25-dic, decisión de Francisco:** reemplazar en el cuaderno la clase 42 por la ampliada (borra la anterior).
 - **La clase 43 adelanta un tramo del MC3** (pruebas múltiples). Al redactar el sílabo, enlazarla en vez de
