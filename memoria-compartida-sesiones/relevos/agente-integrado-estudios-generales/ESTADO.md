@@ -5,7 +5,7 @@
 | **TURNO** | PC |
 | Principal | Sesión local "Agente integrado de estudios generales" (PC, Remote Control; id `session_01JSarGTUMKzdRtJ9A3tWnQx`) |
 | Espejo | Sesión nube "Espejo — Agente integrado de estudios generales" (`session_01AguoXGhX3USeg2VFUHUhvc`) |
-| Último checkpoint | 2026-12-24 (Guayaquil), noche — **PC: destiladas 46 publicaciones** (registro en `archivos/2026-12-24-destilacion-46-publicaciones.md`), 0 skills nuevas, clases 41, 42 y 43 publicadas en el Aula y en el cuaderno |
+| Último checkpoint | 2026-12-25 13:40 (Guayaquil) — **PC: destilado el video «15 usos»** (registro en `archivos/2026-12-25-video-15-usos-ia.md`), 0 skills nuevas y once ampliadas o corregidas; cerrada también la tanda del 24-dic (`archivos/2026-12-24-destilacion-46-publicaciones.md`) |
 | Motivo del último relevo | Toma de posta por A3: Francisco siguió el hilo en la PC. El espejo no había escrito desde el 28-sep |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
@@ -31,23 +31,21 @@ Skills que lo componen: `programa-estudio-profundo-mit` (v2.0, fábrica de progr
 `universidad-abierta-catalogo` (51 fuentes verificadas, 9 pilares) · `metodo-mit-notebooklm-riguroso`
 (método por unidad) · `intereses-educacion-aprendizaje` (insumo de ponderación, no fuente de estudio).
 
-## ⏸ Punto de parada (24-dic-2026, 21:05)
-**Francisco pidió parar. No se retoma sin su orden.** No queda nada corriendo ni a medio escribir.
+## ✅ Cerrado el 25-dic-2026
+Francisco dio la orden de continuar. Quedaron hechas las cinco cosas que faltaban de la tanda del 24-dic y el
+encargo del video «15 usos». **No queda nada corriendo ni a medio escribir.**
 
-Terminado y comprobado: las 46 publicaciones destiladas y su registro; las clases 41, 42 y 43 (Aula, PDF y
-cuaderno); bitácoras; la regla «sin respuesta no es fallo»; el buscador (94 de 94); y la cosechadora de
-LinkedIn, que tardaba más que los 15 minutos de límite de su tarea y dejaba sin clasificar 25 de 41 corridas.
-Ahora baja solo hasta lo conocido: 71 segundos, código 0, prueba en `probar_cosecha.py`. Respaldo en
-`~/.claude/skills-backup/2026-12-24-destilacion-46/`.
+| Qué | Cómo quedó |
+|---|---|
+| `linkedin-guardados-fedphd` | Los dos modos, `SIN_PUENTE`, la avería del límite de 15 minutos y «Recurrencia» corregida |
+| `guardian_red.py` | Dice en palabras el código 0x41306, vigila la fecha del registro de LinkedIn y avisa si a una batería le quitan o le cambian un caso. Autoprueba: 26 de 26 |
+| Clase 42 | Caso nuevo en la página y en el PDF. 🚦 El cuaderno conserva la versión del 24-dic |
+| Buscador | 108 de 108 consultas, 87 en primer puesto. Las 14 nuevas, antes de corregir: 9 de 14 |
+| Mapa | 216 skills, 1.176 aristas, un racimo, 0 huérfanas, 167 notas |
+| Guardián completo | Sin fallos y tres avisos |
 
-Falta, en este orden:
-1. `linkedin-guardados-fedphd/SKILL.md`: contar los dos modos (hasta el puente y `--completa`), el veredicto
-   `SIN_PUENTE`, la avería del límite de 15 minutos, y corregir «Recurrencia», que aún describe la semanal.
-2. `guardian_red.py`: decir en palabras el código 0x41306 (la cortaron antes de terminar) y sumar su caso a la
-   prueba. `guardian_red.json`: vigilar que `linkedin-autoreflex.log` no pase de 5 días.
-3. Decidir si el caso entra en la clase 42: es la primera avería que el guardián halló solo.
-4. Regenerar mapa y cifras; correr la batería y el guardián completo.
-5. Informe final a Francisco, con las tres clases y las decisiones que le tocan.
+Respaldo: `~/.claude/skills-backup/2026-12-25-video-15-usos/`. Lo que el guion nuevo encontró en el equipo de
+Francisco se le informó en el chat y vive en la memoria local; **aquí no se escribe**.
 
 ## Dónde está el Aula (medido el 24-dic-2026)
 **62 páginas HTML**, 54 tarjetas en el índice, un PDF por página más el del índice y **61 fuentes `ready`** en el cuaderno
@@ -56,7 +54,7 @@ Falta, en este orden:
 | Clase | De qué trata | Dónde |
 |---|---|---|
 | 41 · Comprobar es el trabajo | Las cuatro preguntas de «está comprobado» y el defecto plantado | `04-ia-y-sistemas/` |
-| 42 · El equipo que se revisa a sí mismo | Los cuatro sentidos del agente local y cómo falla cada uno en silencio | `04-ia-y-sistemas/` |
+| 42 · El equipo que se revisa a sí mismo | Los cuatro sentidos del agente local y cómo falla cada uno en silencio. Ampliada el 25-dic | `04-ia-y-sistemas/` |
 | 43 · Buscar mil veces encuentra algo | Pruebas múltiples, con calculadora sin conexión | `05-matematica/` |
 
 Taller, con el generador y un comprobador que se examina a sí mismo:
@@ -100,6 +98,7 @@ preguntas del método MIT corridas sobre el corpus ampliado.
 - **Del 24-dic, decisiones de Francisco:** que el guardián de la casa corra solo al encender; activar la
   recuperación de la tarea del Banco Central; guardar en git las skills pendientes; corregir tres citas
   adaptadas de la lección L05; extender a las páginas anteriores el ajuste para teléfono.
+- **Del 25-dic, decisión de Francisco:** reemplazar en el cuaderno la clase 42 por la ampliada (borra la anterior).
 - **La clase 43 adelanta un tramo del MC3** (pruebas múltiples). Al redactar el sílabo, enlazarla en vez de
   repetirla.
 - **Para Francisco (única compuerta abierta):** ¿el siguiente microciclo es el **MC3** (estadística,
