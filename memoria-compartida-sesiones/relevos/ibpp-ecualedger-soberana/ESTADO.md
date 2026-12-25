@@ -540,6 +540,7 @@ Guía 00a: 27 fichas. Nada enviado. Pendiente: conciliar cláusula 12 (código a
 - **Estado:** ENTREGADO el 25-dic-2026 en `01 Centro de Datos y Equipo Desarrollador` (carpeta privada), en G: y E: con huellas iguales: PDF 9799139d905c (13 páginas), Word db43d580be07, correo .txt f8840906bdf2. Siete figuras y veinte preguntas. Parte enviado a la sesión de prompts. Pieza C: la envía solo el titular; no se ha enviado.
 - **Armadores:** `C:\Users\datos\.notebooklm-extractos\in001` (`figs.py`, `armar.py`, `pdf_in.py`, `limpiar.py`, `revisar.py`, `entregar.py`).
 - **Antes de enviar:** en el expediente no hay copia firmada del MdE-001 v3 ni un compromiso de confidencialidad aparte; el pie del informe se apoya en ese marco.
-- **Lectura propia que el titular debe conocer:** la regla «sin llaves ni acceso» se extendió al equipo desarrollador, porque trabaja contratado por Etriek; el plano 1:100 usa medidas supuestas, porque ningún documento fija el área de la sala.
+- **Regla firme (titular, 25-dic-2026):** el equipo desarrollador del Paraguay tampoco conserva llaves ni acceso después de la entrega. El informe ya lo dice así; no cambia.
+- **Supuesto de estudio:** el plano 1:100 usa medidas supuestas, porque ningún documento fija el área de la sala.
 - **Hallazgos técnicos:** en Besu la votación incorporada admite o retira validadores con más de la mitad (cinco de ocho), regla distinta de la decisión de las cuatro partes; el reparto de ocho validadores no cubre Fabric; con seis validadores bastan cuatro firmas y se toleran dos caídas, pero un solo nodo malicioso.
 - **Tensión abierta:** el marco dice que los validadores no se concentran en una sola sede y ahora comparten una sala. Se pregunta al equipo (pregunta 13) sin mencionar el sitio de respaldo (D73).
