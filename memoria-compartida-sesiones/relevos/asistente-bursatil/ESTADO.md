@@ -62,7 +62,7 @@ Soporte interno del canal de análisis bursátil: S&P 500 y empresas de vanguard
 - Pichincha, añadido: junta del 23-nov autorizó hasta 300 M en deuda convertible (primera emisión 80 M). Se había escapado porque la bolsa corta consultas simultáneas (curl 52); `hechos.py` ya reintenta. Repaso de 80 días de las once empresas: nada más sin recoger.
 - Tarea semanal del agente: creada en la app, `asistente-bursatil-lectura-semanal`, viernes 18:00; primera corrida 25-dic. No guardó modo de permisos: puede detenerse a preguntar. Sin probar todavía.
 
-- 10-Q de Nvidia INCORPORADO a su informe el 25-dic (orden de Francisco): secciones 1, 3, 4 y 6, con PDF y copia en Downloads. El Comparativo no se tocó por esto.
+- 10-Q de Nvidia INCORPORADO a su informe el 25-dic (orden de Francisco): secciones 1, 3, 4 y 6, con PDF y copia en Downloads. También en el Comparativo (secciones 1, 3 y 6), por orden posterior; el orden no cambia.
 - **Consulta de fondo del comparativo (25-dic-2026), respondida en la conversación.** El orden no cambia. Dos correcciones autorizadas por Francisco y APLICADAS el 25-dic (Comparativo, Pichincha, Produbanco, Favorita, sus PDF e INSTRUCCIONES_SEGUIMIENTO): (a) cobertura de bancos: faltaba la cartera COVID-19 por vencer (cuentas 1491 y 1494): Pichincha 171 % (no 176), Produbanco 77 % (no 79; alerta en 75), sistema 111 % (no 113), Guayaquil 101 %; (b) descuento de Favorita: US$ 156 M sobre el patrimonio de los propietarios 2024, y solo US$ 38 M frente al de la matriz 2025. Nvidia: 10-Q leído en la SEC (se abre en el navegador integrado): debilidades materiales confirmadas; el dato que decide es la investigación del directorio.
 
 ## Archivos centrales
