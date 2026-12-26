@@ -5,7 +5,7 @@
 | **TURNO** | **PC** |
 | Principal | Sesión local "Ingienería de prompts" (PC, Remote Control). Id verificado hoy y alcanzable: `local_593653b2-0b8d-4672-a262-7237730a57c6`. El id antiguo del registro era `session_01MphM19RtWVBQR6kak85J96` (no comprobado hoy) |
 | Espejo | Sesión nube "Espejo — Ingienería de prompts" |
-| Último checkpoint | 2026-12-25 noche — PC: Francisco aprobó las cuatro decisiones de la cooperativa digital y fijó el salario básico de 2027 para las piezas; encargadas a Matriz las versiones 2. |
+| Último checkpoint | 2026-12-25 19:55 — PC: EN PAUSA por orden de Francisco, para dejar el equipo al agente del video del O3; sin reactivación programada. Al volver: verificar el audio y el video v2 de la cooperativa cuando Matriz los entregue, mirar la lámina 8 de la presentación v2 y seguir la cola de la versión 11 del registro. |
 | Motivo del último relevo | **Orden de Francisco (5-dic-2026).** Dos razones concretas: (1) la PC volvió a responder, así que el motivo de la toma automática del 28-sep —«PC detenida»— ya no se sostiene; (2) el pendiente BLOQUEANTE del 1-dic es un video de YouTube que **la nube no puede abrir y la PC sí** |
 
 ## 🚦 Regla de datos de este canal — leer antes de escribir aquí
